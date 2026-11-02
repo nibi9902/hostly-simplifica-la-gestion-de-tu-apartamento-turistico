@@ -2,7 +2,7 @@
   "common": {
     "eyebrow": "Legal",
     "last_updated": "Última actualització: {{date}}",
-    "last_updated_value": "octubre de 2026",
+    "last_updated_value": "novembre de 2026",
     "index": "Índex",
     "otras": "Altres pàgines legals"
   },
@@ -162,7 +162,8 @@
     "h2_5": "5. Preus i facturació",
     "li_5_1": "El preu del pla Complet és de 40 €/mes per apartament (35 €/mes per apartament a partir de 5 apartaments), més IVA.",
     "li_5_2": "La facturació és mensual per avançat.",
-    "li_5_3": "Els preus no inclouen l'IVA: s'afegeix a cada factura, al tipus vigent. Si actives el cobrament online de la taxa turística, aquest cobrament porta una comissió del 5 % sobre la taxa, que pots fer pagar a l'hoste.",
+    "li_5_3": "Els preus no inclouen l'IVA: s'afegeix a cada factura, al tipus vigent. Si actives el cobrament online de la taxa turística, cada cobrament porta una comissió del 5 % de la taxa més 0,25 €, que per defecte paga l'hoste (pots triar pagar-la tu).",
+    "li_5_taxa": "Cobrament de la taxa al pla Gratis sense compte de Stripe: si actives el cobrament i encara no has connectat un compte de Stripe, Hostly cobra la taxa als teus hostes en nom teu, amb el seu propi compte de Stripe, i te la guarda fins que la retires. Per retirar-la, dones les teves dades i el teu IBAN al formulari de Stripe; des d'aquell moment reps al teu compte el que tinguis guardat, i els cobraments nous van directament al teu compte. Hostly guarda un màxim de 1.000 € per compte: quan s'arriba a aquesta xifra, els hostes deixen de pagar la taxa online fins que la retires. T'avisem abans de cada declaració. Declarar i pagar la taxa a l'Administració continua sent responsabilitat teva.",
     "li_5_4": "Podem canviar els preus del pla Complet avisant-te amb 30 dies d'antelació. El pla Gratis continua sent gratis.",
     "h2_6": "6. Cancel·lació",
     "p_6": "Pots cancel·lar en qualsevol moment escrivint-nos a {{email}}, sense permanència ni penalització. L'accés es manté fins al final del període pagat. Si ets consumidor, a més pots desistir del pla Complet en els 14 dies naturals següents a contractar-lo, sense donar explicacions; si ens demanes que comencem a prestar-te el servei dins d'aquest termini i després desisteixes, només pagaràs la part ja prestada.",

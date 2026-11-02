@@ -163,7 +163,7 @@ export const FEATURES_CA: Feature[] = [
       {
         step: 4,
         title: 'L\'hoste paga la taxa turística',
-        body: 'Si actives el cobrament, l\'hoste paga la taxa amb targeta en fer el check-in, a través de Stripe. El cobrament porta una comissió del 5 %, que pots fer pagar a l\'hoste. Tu no has de perseguir ningú.',
+        body: 'Si actives el cobrament, l\'hoste paga la taxa amb targeta en fer el check-in, a través de Stripe. El cobrament porta una comissió del 5 % + 0,25 €, que pots fer pagar a l\'hoste. Tu no has de perseguir ningú.',
         pantalla: [
           { t: 'cap', text: 'Taxa turística', val: '14,00 €' },
           { t: 'nota', text: '2 persones · 4 nits' },
@@ -223,7 +223,7 @@ export const FEATURES_CA: Feature[] = [
       {
         question: 'Puc cobrar la taxa turística a l\'hoste?',
         answer:
-          'Sí. Si ho actives, l\'hoste la paga amb targeta en fer el check-in, a través de Stripe. El cobrament porta una comissió del 5 %; tu decideixes si la paga l\'hoste.',
+          'Sí. Si ho actives, l\'hoste la paga amb targeta en fer el check-in, a través de Stripe. El cobrament porta una comissió del 5 % + 0,25 €; tu decideixes si la paga l\'hoste.',
       },
       {
         question: 'Quant costa?',
@@ -1131,7 +1131,7 @@ export const FEATURES_CA: Feature[] = [
       },
       {
         title: 'Cobrar-la a l\'hoste',
-        body: 'Actives el cobrament i l\'hoste paga la taxa amb targeta en fer el check-in, a través de Stripe. El cobrament porta una comissió del 5 %, que pots fer pagar a l\'hoste. Tu no has de perseguir ningú.',
+        body: 'Actives el cobrament i l\'hoste paga la taxa amb targeta en fer el check-in, a través de Stripe. El cobrament porta una comissió del 5 % + 0,25 €, que pots fer pagar a l\'hoste. Tu no has de perseguir ningú.',
       },
     ],
     relatedFeatures: ['check-in-online', 'finanzas', 'conecta-todo'],
@@ -1149,7 +1149,7 @@ export const FEATURES_CA: Feature[] = [
       {
         question: 'Puc cobrar-la a l\'hoste?',
         answer:
-          'Sí. Si ho actives, l\'hoste la paga amb targeta en fer el check-in, a través de Stripe. El cobrament porta una comissió del 5 %; tu decideixes si la paga l\'hoste.',
+          'Sí. Si ho actives, l\'hoste la paga amb targeta en fer el check-in, a través de Stripe. El cobrament porta una comissió del 5 % + 0,25 €; tu decideixes si la paga l\'hoste.',
       },
     ],
   },

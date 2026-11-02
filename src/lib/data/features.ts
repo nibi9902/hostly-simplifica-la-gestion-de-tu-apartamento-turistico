@@ -243,7 +243,7 @@ export const FEATURES: Feature[] = [
       {
         step: 4,
         title: 'El huésped paga la tasa turística',
-        body: 'Si activas el cobro, el huésped paga la tasa con tarjeta al hacer el check-in, a través de Stripe. El cobro lleva una comisión del 5 %, que puedes hacer pagar al huésped. Tú no persigues a nadie.',
+        body: 'Si activas el cobro, el huésped paga la tasa con tarjeta al hacer el check-in, a través de Stripe. El cobro lleva una comisión del 5 % + 0,25 €, que puedes hacer pagar al huésped. Tú no persigues a nadie.',
         pantalla: [
           { t: 'cap', text: 'Tasa turística', val: '14,00 €' },
           { t: 'nota', text: '2 personas · 4 noches' },
@@ -303,7 +303,7 @@ export const FEATURES: Feature[] = [
       {
         question: '¿Puedo cobrar la tasa turística al huésped?',
         answer:
-          'Sí. Si lo activas, el huésped la paga con tarjeta al hacer el check-in, a través de Stripe. El cobro lleva una comisión del 5 %; tú decides si la paga el huésped.',
+          'Sí. Si lo activas, el huésped la paga con tarjeta al hacer el check-in, a través de Stripe. El cobro lleva una comisión del 5 % + 0,25 €; tú decides si la paga el huésped.',
       },
       {
         question: '¿Cuánto cuesta?',
@@ -1213,7 +1213,7 @@ export const FEATURES: Feature[] = [
       },
       {
         title: 'Cobrarla al huésped',
-        body: 'Activas el cobro y el huésped paga la tasa con tarjeta al hacer el check-in, a través de Stripe. El cobro lleva una comisión del 5 %, que puedes hacer pagar al huésped. Tú no persigues a nadie.',
+        body: 'Activas el cobro y el huésped paga la tasa con tarjeta al hacer el check-in, a través de Stripe. El cobro lleva una comisión del 5 % + 0,25 €, que puedes hacer pagar al huésped. Tú no persigues a nadie.',
       },
     ],
     relatedFeatures: ['check-in-online', 'finanzas', 'conecta-todo'],
@@ -1231,7 +1231,7 @@ export const FEATURES: Feature[] = [
       {
         question: '¿Puedo cobrársela al huésped?',
         answer:
-          'Sí. Si lo activas, el huésped la paga con tarjeta al hacer el check-in, a través de Stripe. El cobro lleva una comisión del 5 %; tú decides si la paga el huésped.',
+          'Sí. Si lo activas, el huésped la paga con tarjeta al hacer el check-in, a través de Stripe. El cobro lleva una comisión del 5 % + 0,25 €; tú decides si la paga el huésped.',
       },
     ],
   },

@@ -2,7 +2,7 @@
   "common": {
     "eyebrow": "Legal",
     "last_updated": "Última actualización: {{date}}",
-    "last_updated_value": "octubre de 2026",
+    "last_updated_value": "noviembre de 2026",
     "index": "Índice",
     "otras": "Otras páginas legales"
   },
@@ -162,7 +162,8 @@
     "h2_5": "5. Precios y facturación",
     "li_5_1": "El precio del plan Completo es de 40 €/mes por apartamento (35 €/mes por apartamento a partir de 5 apartamentos), más IVA.",
     "li_5_2": "La facturación es mensual por adelantado.",
-    "li_5_3": "Los precios no incluyen IVA: se añade en cada factura, al tipo vigente. Si activas el cobro online de la tasa turística, ese cobro lleva una comisión del 5 % sobre la tasa, que puedes hacer pagar al huésped.",
+    "li_5_3": "Los precios no incluyen IVA: se añade en cada factura, al tipo vigente. Si activas el cobro online de la tasa turística, cada cobro lleva una comisión del 5 % de la tasa más 0,25 €, que por defecto paga el huésped (puedes elegir pagarla tú).",
+    "li_5_taxa": "Cobro de la tasa en el plan Gratis sin cuenta de Stripe: si activas el cobro y todavía no has conectado una cuenta de Stripe, Hostly cobra la tasa a tus huéspedes en tu nombre, con su propia cuenta de Stripe, y te la guarda hasta que la retiras. Para retirarla, das tus datos y tu IBAN en el formulario de Stripe; desde ese momento recibes en tu cuenta lo que tengas guardado, y los cobros nuevos van directamente a tu cuenta. Hostly guarda un máximo de 1.000 € por cuenta: al llegar a esa cifra, los huéspedes dejan de pagar la tasa online hasta que la retiras. Te avisamos antes de cada declaración. Declarar y pagar la tasa a la Administración sigue siendo responsabilidad tuya.",
     "li_5_4": "Podemos cambiar los precios del plan Completo avisándote con 30 días de antelación. El plan Gratis sigue siendo gratis.",
     "h2_6": "6. Cancelación",
     "p_6": "Puedes cancelar en cualquier momento escribiéndonos a {{email}}, sin permanencia ni penalización. El acceso se mantiene hasta el final del periodo pagado. Si eres consumidor, además puedes desistir del plan Completo en los 14 días naturales siguientes a contratarlo, sin dar explicaciones; si nos pides que empecemos a prestarte el servicio dentro de ese plazo y luego desistes, solo pagarás la parte ya prestada.",
