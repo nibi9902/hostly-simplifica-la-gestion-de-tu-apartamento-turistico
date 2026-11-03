@@ -46,6 +46,7 @@ export default function Terminos() {
             <li>{t("terminos.li_5_2")}</li>
             <li>{t("terminos.li_5_3")}</li>
             <li>{t("terminos.li_5_taxa")}</li>
+            <li>{t("terminos.li_5_moneder")}</li>
             <li>{t("terminos.li_5_4")}</li>
             <li>{t("terminos.li_5_5")}</li>
           </ul>
