@@ -138,7 +138,7 @@
   ],
   "rewrites": [
     {
-      "source": "/f/:slug([23456789abcdefghjkmnpqrstuvwxyz]{10})",
+      "source": "/f/:slug",
       "destination": "https://uyaycbrjdgabzrpugznd.supabase.co/functions/v1/factura-pdf?f=:slug"
     },
     {
