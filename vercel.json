@@ -142,6 +142,10 @@
       "destination": "https://uyaycbrjdgabzrpugznd.supabase.co/functions/v1/factura-pdf?f=:slug"
     },
     {
+      "source": "/z/:slug",
+      "destination": "https://uyaycbrjdgabzrpugznd.supabase.co/functions/v1/trimestre-zip?z=:slug"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
