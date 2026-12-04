@@ -379,7 +379,7 @@ details.mes[open] > summary::before{content:"i"}
       <ol>
         <li>A la pàgina del model 036, entra a «Modelo 036. Cumplimentación y presentación telemática» (el formulari complet, no el de Censos WEB).</li>
         <li>Marca que és una modificació, no una alta.</li>
-        <li>A la pàgina de les activitats, afegeix-ne una de nova: epígraf <span class="k">685</span>, amb l'adreça del pis i la data d'inici (<span class="k">01/12/2026</span>).</li>
+        <li>A la pàgina de les activitats, afegeix-ne una de nova: epígraf <span class="k">861.1</span> (el <span class="k">685</span> si fas serveis d'hotel), amb l'adreça del pis i la data d'inici (<span class="k">01/12/2026</span>).</li>
         <li>A la part de l'IVA, comprova que hi ets d'alta i que el presentes cada trimestre. Si l'altra feina no tenia IVA, l'has d'afegir.</li>
         <li>Valida, envia i guarda el PDF.</li>
       </ol>
@@ -393,7 +393,7 @@ details.mes[open] > summary::before{content:"i"}
     <details class="mes"><summary>Més detall: com es fa</summary><div class="mes-body">
       <ol>
         <li>Si la comunitat encara no té NIF, primer s'ha de demanar, amb un contracte signat per tots que digui el percentatge de cadascú.</li>
-        <li>El 036 es fa a nom de la comunitat, amb el formulari complet («Modelo 036. Cumplimentación y presentación telemática»): activitat <span class="k">685</span>, adreça del pis i IVA cada trimestre.</li>
+        <li>El 036 es fa a nom de la comunitat, amb el formulari complet («Modelo 036. Cumplimentación y presentación telemática»): activitat <span class="k">861.1</span> (o <span class="k">685</span> amb serveis d'hotel), adreça del pis i IVA cada trimestre.</li>
         <li>Cada trimestre, la comunitat presenta un sol 303 amb tot el pis.</li>
         <li>A la renda, cadascú declara la seva part.</li>
       </ol>
@@ -402,7 +402,7 @@ details.mes[open] > summary::before{content:"i"}
   </div>
 
   <div data-if="q036_viu=no&q036_altra=no&q036_prop!=cb">
-    <div class="mitges" data-if="q036_prop=mitges">Pis a mitges: us recomanem fer una comunitat de bienes, amb una sola alta i un sol 303. Pregunteu-ho a la gestoria. Si ho feu per separat, cada propietari fa tots aquests passos amb la seva Cl@ve.</div>
+    <div class="mitges" data-if="q036_prop=mitges">Pis a mitges: el més senzill és que només un de vosaltres faci aquests passos i després les factures i el 303 de tot el pis. Si preferiu declarar cadascú la seva part, cada propietari fa tots els passos amb la seva Cl@ve.</div>
 
     <div class="steps">
 
@@ -500,9 +500,8 @@ details.mes[open] > summary::before{content:"i"}
             <figure class="shot"><div class="img"><img src="passos-036-303/img/c036_x861_07.png" alt="Resultat: epígraf 861.1, Alquiler de viviendas, amb Seleccionar en vermell" loading="lazy"></div></figure>
           </div>
         </div>
-        <details class="mes"><summary>Més detall: 685 o 861.1</summary><div class="mes-body">
-          <p>Aquest número diu a què et dediques. La pàgina d'Hisenda diu el 685 («Alojamientos turísticos extrahoteleros») per als pisos turístics, tant si fas serveis com si no. Moltes gestories fan servir el 861.1 («Alquiler de viviendas»).</p>
-          <p>Al formulari real, la diferència és la renda: amb el 685 Hisenda t'apunta sola al model 130 cada trimestre; amb el 861.1 et pregunta si tens algú contractat i, si no, no. Quin toca, ho decideix la gestoria.</p>
+        <details class="mes"><summary>Més detall: 861.1 o 685</summary><div class="mes-body">
+          <p>Aquest número diu a què et dediques. Sense serveis d'hotel, el 861.1 («Alquiler de viviendas»): només t'apunta a l'IVA. Amb serveis d'hotel, el 685 («Alojamientos turísticos extrahoteleros»), que porta també el model 130 cada trimestre.</p>
         </div></details>
       </div>
 
@@ -639,19 +638,19 @@ details.mes[open] > summary::before{content:"i"}
           <h3>Mira què t'ha posat</h3>
           <ul class="do" data-if="q036_epi=685">
             <li><span>IVA: <b>«Régimen general»</b>. Està bé.</span></li>
-            <li><span>Renda: <b>«Estimación Directa Simplificada»</b> i <b>«Pagos fraccionados»</b>. Amb el 685 sempre hi surt, i aquí no es pot treure.</span></li>
+            <li><span>Renda: <b>«Estimación Directa Simplificada»</b> i <b>«Pagos fraccionados»</b>. Amb serveis d'hotel és correcte.</span></li>
           </ul>
           <ul class="do" data-if="q036_epi=8611">
             <li><span>IVA: <b>«Régimen general»</b>. Està bé.</span></li>
             <li data-if="q036_treb=no"><span>Renda: no hi surt res. Està bé: no fas el model 130.</span></li>
             <li data-if="q036_treb=si"><span>Renda: hi surten <b>«Pagos fraccionados»</b>. Amb algú contractat és normal.</span></li>
           </ul>
-          <p class="alerta" data-if="q036_epi=685&q036_treb=no"><b>Abans d'enviar-ho, pregunta-ho a la gestoria.</b> «Pagos fraccionados» vol dir fer el model 130 cada trimestre, a més del 303. Sense ningú contractat, potser no et toca: depèn de si ha de ser el 685 o el 861.1.</p>
-          <p class="alerta" data-if="q036_treb=si"><b>A part del 303, cada trimestre hauràs de fer el model 130</b> (un pagament a compte de la renda). Demana a la gestoria com fer-lo.</p>
+          <p class="alerta" data-if="q036_epi=685"><b>A part del 303, cada trimestre hauràs de fer el model 130</b> (un pagament a compte de la renda). Demana a la gestoria com fer-lo.</p>
+          <p class="alerta" data-if="q036_epi=8611&q036_treb=si"><b>A part del 303, cada trimestre hauràs de fer el model 130</b> (un pagament a compte de la renda). Demana a la gestoria com fer-lo.</p>
         </div>
         <figure class="shot" data-if="q036_epi=685">
           <div class="img"><img src="passos-036-303/img/c036_19_regimenes.png" alt="Regímenes aplicables amb el 685: IVA règim general i IRPF amb pagaments fraccionats, en blau" loading="lazy"></div>
-          <figcaption>Formulari oficial amb el 685. Tot surt sol.</figcaption>
+          <figcaption>Formulari oficial amb el 685: tot surt sol.</figcaption>
         </figure>
         <figure class="shot" data-if="q036_epi=8611&q036_treb=no">
           <div class="img"><img src="passos-036-303/img/c036_x861_19.png" alt="Regímenes aplicables amb el 861.1: només IVA règim general, en blau" loading="lazy"></div>
@@ -664,7 +663,7 @@ details.mes[open] > summary::before{content:"i"}
         <details class="mes"><summary>Més detall</summary><div class="mes-body">
           <p>«Régimen general» és la manera de l'IVA que t'explica aquesta guia: cobres el 10 % als hostes i cada 3 mesos pagues la diferència amb l'IVA de les teves factures.</p>
           <p>«Pagos fraccionados» vol dir pagar una part de la renda cada 3 mesos amb el model 130. La llei diu que llogar pisos només és un negoci a la renda si tens algú contractat a jornada completa o si fas serveis d'hotel.</p>
-          <p>Ho hem provat al formulari real: amb el 685, la renda s'hi posa sola i no es pot treure (si ho intentes, dona errors). Amb el 861.1, si contestes que no tens ningú contractat, només posa l'IVA; si contestes que sí, també hi posa la renda i els pagaments fraccionats. Totes dues opcions validen sense errors.</p>
+          <p>Ho hem provat al formulari real: amb el 685, la renda s'hi posa sola i no es pot treure. Amb el 861.1, si no tens ningú contractat, només hi posa l'IVA.</p>
         </div></details>
       </div>
 
@@ -674,23 +673,13 @@ details.mes[open] > summary::before{content:"i"}
           <h3>Altres dades d'IVA</h3>
         </div>
         <div class="pf">
-          <div class="pf-pas" data-if="q036_plat=no">
-            <p class="pf-t"><span>Pestanya <span class="bn">Otros datos de IVA</span>. La data d'inici ja hi és. La resta, en blanc. Fes clic a <span class="bn go">Para continuar…</span>.</span></p>
+          <div class="pf-pas">
+            <p class="pf-t"><span>Pestanya <span class="bn">Otros datos de IVA</span>. La data d'inici ja hi és. A <q>Registros</q> (el ROI) no hi marquis res, i la resta també en blanc. Fes clic a <span class="bn go">Para continuar…</span>.</span></p>
             <figure class="shot"><div class="img"><img src="passos-036-303/img/c036_21_iva.png" alt="Otros datos de IVA: data d'inici en blau, enllaç per continuar en vermell" loading="lazy"></div></figure>
           </div>
-          <div class="pf-pas" data-if="q036_plat=si">
-            <p class="pf-t"><span>Pestanya <span class="bn">Otros datos de IVA</span>. La data d'inici ja hi és.</span></p>
-            <p class="pf-t"><span>Si la gestoria et diu que t'apuntis al ROI: obre <q>Registros…</q>, marca <b>SÍ</b> i posa la data. Continua.</span></p>
-            <figure class="shot"><div class="img"><img src="passos-036-303/img/c036_21_roi.png" alt="Otros datos de IVA: data d'inici en blau; ROI amb SÍ i data en vermell" loading="lazy"></div><figcaption>Només si la gestoria et diu que sí al ROI.</figcaption></figure>
-          </div>
         </div>
-        <details class="mes" data-if="q036_plat=si"><summary>Més detall: el ROI i les comissions</summary><div class="mes-body">
-          <p>El ROI és una llista d'Hisenda de qui compra o ven a empreses d'altres països de la UE. Airbnb (Irlanda) i Booking (Països Baixos) et cobren la comissió des de fora.</p>
-          <ul>
-            <li><b>Si t'apuntes al ROI:</b> donaràs el teu número d'IVA a Airbnb i Booking i et cobraran la comissió sense IVA. Tu l'apuntaràs al 303 en dues caselles que es compensen (no pagues més), i cada trimestre faràs un paper més, el model 349.</li>
-            <li><b>Si no t'hi apuntes:</b> la plataforma et pot cobrar la comissió amb IVA.</li>
-          </ul>
-          <p>Quina és la bona per a tu encara està per confirmar: decideix-ho amb la gestoria abans d'enviar el 036.</p>
+        <details class="mes"><summary>Més detall: per què no el ROI</summary><div class="mes-body">
+          <p>El ROI és el registre de qui opera amb empreses d'altres països de la UE, com Airbnb (Irlanda) i Booking (Països Baixos). Si t'hi apuntes, cada trimestre has de presentar un model més, el 349, i normalment costa més del que estalvies. Per això no t'hi apuntis, llevat que la teva gestoria et digui el contrari.</p>
         </div></details>
       </div>
 
@@ -860,26 +849,9 @@ details.mes[open] > summary::before{content:"i"}
         <p><b>Casella 04:</b> el preu de les estades sense l'IVA. Si els hostes han pagat 1.100 € amb l'IVA, la 04 és 1.000 €. Compta el que ha pagat l'hoste (preu, neteja i taxa turística), no el que t'ingressa Airbnb, que ja té la comissió descomptada.</p>
         <p data-if="q303_prop=mitges"><b>A mitges:</b> la teva meitat. La calculadora ja ho divideix.</p>
         <p><b>Caselles 28 i 29:</b> només factures a nom teu i amb el teu NIF (neteja, gestor, subministraments, reparacions…). Un tiquet no serveix.</p>
+        <p><b>Les comissions d'Airbnb i Booking:</b> no van a la 28 ni a la 29. Te les facturen des de fora d'Espanya i aquest IVA no es pot restar.</p>
+        <p><b>Només l'IVA que tingui a veure amb estades amb IVA.</b> A la primera declaració, la del gener de 2027, resta només l'IVA de les factures del desembre de 2026: a l'octubre i al novembre les estades encara no portaven IVA.</p>
         <p><b>La taxa turística:</b> compta-la. Va dins el preu sobre el qual es calcula l'IVA.</p>
-      </div></details>
-    </div>
-
-    <div class="step" data-if="q303_hostes=si&q303_roi=si">
-      <div class="num" aria-hidden="true"></div>
-      <div class="txt">
-        <h3>Les comissions d'Airbnb i Booking</h3>
-        <ul class="do">
-          <li><span>Casella <span class="k">10</span>: <span class="val-calc" data-c="c10" data-def="les comissions sense IVA"></span>.</span></li>
-          <li><span>Casella <span class="k">11</span>: <span class="val-calc" data-c="c11" data-def="el 21 % de la 10"></span>.</span></li>
-          <li><span>Casella <span class="k">36</span>: <span class="val-calc" data-c="c36" data-def="el mateix que la 10"></span>.</span></li>
-          <li><span>Casella <span class="k">37</span>: <span class="val-calc" data-c="c37" data-def="el mateix que la 11"></span>.</span></li>
-        </ul>
-        <p class="why">La 11 i la 37 es compensen: no pagues més.</p>
-        <p class="alerta"><b>A més, cada 3 mesos has de presentar el model 349</b> amb les comissions de cada plataforma. Demana a la gestoria com fer-lo.</p>
-      </div>
-      <details class="mes"><summary>Més detall</summary><div class="mes-body">
-        <p>Com que la comissió t'arriba sense IVA, la llei diu que l'IVA te'l poses tu mateix (caselles 10 i 11) i te'l restes alhora (36 i 37). La 10 i la 11 són a la mateixa pàgina que la 04; la 36 i la 37, a la part de l'IVA de les factures.</p>
-        <p data-if="q303_llarga=si">Amb estades de més d'un mes, a la 37 hi va només el percentatge que et pots restar. Llavors no es compensen del tot.</p>
       </div></details>
     </div>
 
@@ -932,17 +904,21 @@ details.mes[open] > summary::before{content:"i"}
           <p class="pf-t"><span>Surten unes pàgines més. A <q>Principal</q>, fes clic al llapis.</span></p>
           <p class="pf-t" data-if="q303_epi=685"><span>Tria la clau <span class="k">A03</span> i escriu <span class="k">685</span>. Fes clic a <span class="bn">Aceptar</span>.</span></p>
           <p class="pf-t" data-if="q303_epi=8611"><span>Tria la clau <span class="k">A01</span> i escriu <span class="k">861.1</span>. Fes clic a <span class="bn">Aceptar</span>.</span></p>
-          <figure class="shot"><div class="img"><img src="passos-036-303/img/303_390_actividad.png" alt="Activitat principal: Alojamientos turísticos extrahoteleros, clau A03, epígraf 685, amb el llapis en vermell" loading="lazy"></div><figcaption data-if="q303_epi=685">L'activitat principal.</figcaption><figcaption data-if="q303_epi=8611">Exemple amb el 685. Amb el 861.1 hi ha de sortir la clau A01.</figcaption></figure>
+          <figure class="shot" data-if="q303_epi=685"><div class="img"><img src="passos-036-303/img/303_390_actividad.png" alt="Activitat principal: Alojamientos turísticos extrahoteleros, clau A03, epígraf 685, amb el llapis en vermell" loading="lazy"></div><figcaption>L'activitat principal.</figcaption></figure>
+          <figure class="shot petita" data-if="q303_epi=8611"><div class="img"><img src="passos-036-303/img/303_390_861_finestra.png" alt="Finestra Actividad: clau A01, epígraf 861.1 i el botó Aceptar en vermell" loading="lazy"></div><figcaption>Formulari oficial del 303: clau A01 i epígraf 861.1.</figcaption></figure>
+          <figure class="shot" data-if="q303_epi=8611"><div class="img"><img src="passos-036-303/img/303_390_actividad_861.png" alt="Activitat principal: Alquiler de viviendas, clau A01, epígraf 861.1, en blau" loading="lazy"></div><figcaption>Ha de quedar així.</figcaption></figure>
         </div>
         <div class="pf-pas">
           <p class="pf-t"><span>Casella <span class="k">80</span>: <span class="val-calc" data-c="c80" data-def="les estades amb IVA de tot l'any, sense IVA"></span>.</span></p>
           <p class="pf-t" data-if="q303_llarga=si"><span>Casella <span class="k">83</span>: <span class="val-calc" data-c="c83" data-def="les estades de més d'un mes de tot l'any"></span>.</span></p>
+          <p class="pf-t" data-if="q303_llarga=si"><span>Com que tens estades de més de 30 nits, omple també l'apartat <q>Prorrata</q>: el total que has cobrat l'any, el que portava IVA i el percentatge. El codi d'activitat (CNAE), demana'l a la gestoria.</span></p>
           <p class="pf-t"><span>La <span class="k">88</span> surt sola: <span class="val-calc auto" data-c="c88" data-def="la suma"></span>. Les altres pàgines, en blanc.</span></p>
           <figure class="shot"><div class="img"><img src="passos-036-303/img/303_390_operaciones.png" alt="Operaciones realizadas en el ejercicio: caselles 80 i 83 en vermell, 88 en blau" loading="lazy"></div><figcaption>El que has cobrat en tot l'any.</figcaption></figure>
         </div>
       </div>
       <details class="mes"><summary>Més detall</summary><div class="mes-body">
-        <p>Aquestes pàgines substitueixen el 390, el resum de l'any. Al formulari, el 685 només entra amb la clau A03; amb la A01 (la d'arrendadors) diu que no és vàlid.</p>
+        <p>Aquestes pàgines substitueixen el 390, el resum de l'any. Si et dones de baixa abans del desembre, no hi ha declaració del gener i el resum es fa a part, amb el model 390.</p>
+        <p data-if="q303_epi=685">Al formulari, el 685 només entra amb la clau A03; amb la A01 (la d'arrendadors) diu que no és vàlid.</p>
         <p><b>La 80</b> és la suma de les caselles 04 de les quatre declaracions de l'any. El 2026 només hi ha el desembre, per tant és el mateix que la 04 d'ara.</p>
         <p><b>La 83</b> són les estades sense IVA. Per al 2026 encara està per confirmar si hi van les estades de gener a novembre, quan encara no hi havia IVA.</p>
       </div></details>
