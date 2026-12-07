@@ -174,7 +174,7 @@ Exemple: la factura de la llum del desembre porta 21,00 € d'IVA. El pis ha est
 :::detall Per què no es desgraven les comissions d'Airbnb i de Booking?
 Les factures d'aquestes plataformes s'emeten des d'un altre país d'Europa. Per desgravar-ne l'IVA caldria inscriure's en un registre específic (el d'operadors intracomunitaris) i presentar una declaració més (el model 349).
 
-La gestoria amb qui hem contrastat aquesta guia no ho recomana per a un propietari: comporta més feina que estalvi. Només es desgrava l'IVA de les factures espanyoles.
+Per a un propietari, normalment no compensa: comporta més feina que estalvi. Només es desgrava l'IVA de les factures espanyoles.
 :::fi
 
 :::detall El criteri general
@@ -275,9 +275,9 @@ Esmorzars, neteja o canvi de llençols durant l'estada, recepció.
 
 ### Reserves cobrades abans de l'1 de desembre
 
-El decret no preveu cap norma per a aquest cas. La regla general de l'IVA estableix que un pagament anticipat es té en compte el dia en què es cobra. Per això la gestoria ens indica que els imports cobrats abans de l'1 de desembre no porten IVA, encara que l'estada sigui posterior.
+El decret no preveu cap norma per a aquest cas. La regla general de l'IVA estableix que un pagament anticipat es té en compte el dia en què es cobra. Per això, els imports cobrats abans de l'1 de desembre no porten IVA, encara que l'estada sigui posterior.
 
-Amb Airbnb no és tan clar: l'hoste paga en el moment de reservar, però l'ingrés arriba l'endemà de l'entrada. Hisenda no n'ha publicat cap criteri. Convé consultar-ho amb la gestoria.
+Amb Airbnb no és tan clar: l'hoste paga en el moment de reservar, però l'ingrés arriba l'endemà de l'entrada. Hisenda no n'ha publicat cap criteri. Convé consultar-ho amb una gestoria.
 
 ### Un gestor porta el pis
 
