@@ -17,6 +17,7 @@ import { paginaVista } from "./lib/seguiment";
 const Empezar = lazy(() => import("./pages/Empezar"));
 const Calcula = lazy(() => import("./pages/Calcula"));
 const Guia = lazy(() => import("./pages/Guia"));
+const IvaPisosTuristicos = lazy(() => import("./pages/IvaPisosTuristicos"));
 const ComparativaChekin = lazy(() => import("./pages/comparativa/Chekin"));
 const Propietarios = lazy(() => import("./pages/personas/Propietarios"));
 const GestoresPequenos = lazy(() => import("./pages/personas/GestoresPequenos"));
@@ -193,6 +194,7 @@ const App = () => (
 
               {/* Super Guia */}
               <Route path="guia" element={<Guia />} />
+              <Route path="iva-pisos-turisticos" element={<IvaPisosTuristicos />} />
 
               {/* Comparatives */}
               <Route path="comparativa/chekin" element={<ComparativaChekin />} />

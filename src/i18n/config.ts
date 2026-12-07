@@ -14,6 +14,8 @@ import esSeo            from './locales/es/seo.json';
 import esPersonas       from './locales/es/personas.json';
 import esComparativa    from './locales/es/comparativa.json';
 import esEmbut          from './locales/es/embut.json';
+// TODO castellà: mentre el text català no estigui aprovat, /es ensenya el català
+import esIva            from './locales/ca/iva.json';
 
 import caCommon         from './locales/ca/common.json';
 import caHome           from './locales/ca/home.json';
@@ -26,6 +28,7 @@ import caSeo            from './locales/ca/seo.json';
 import caPersonas       from './locales/ca/personas.json';
 import caComparativa    from './locales/ca/comparativa.json';
 import caEmbut          from './locales/ca/embut.json';
+import caIva            from './locales/ca/iva.json';
 
 export const SUPPORTED_LANGS = ['es', 'ca'] as const;
 export type Lang = typeof SUPPORTED_LANGS[number];
@@ -33,7 +36,7 @@ export const DEFAULT_LANG: Lang = 'es';
 
 export const NAMESPACES = [
   'common', 'home', 'funcionalidades', 'demos',
-  'alternativas', 'blog', 'legal', 'seo', 'personas', 'comparativa', 'embut',
+  'alternativas', 'blog', 'legal', 'seo', 'personas', 'comparativa', 'embut', 'iva',
 ] as const;
 
 export const resources = {
@@ -49,6 +52,7 @@ export const resources = {
     personas: esPersonas,
     comparativa: esComparativa,
     embut: esEmbut,
+    iva: esIva,
   },
   ca: {
     common: caCommon,
@@ -62,6 +66,7 @@ export const resources = {
     personas: caPersonas,
     comparativa: caComparativa,
     embut: caEmbut,
+    iva: caIva,
   },
 } as const;
 

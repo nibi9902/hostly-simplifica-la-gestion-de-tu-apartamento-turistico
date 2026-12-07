@@ -1,0 +1,288 @@
+{
+  "meta_title": "IVA del 10 % als pisos turístics: què has de fer",
+  "meta_description": "Des de l'1 de desembre de 2026, les estades de 30 nits o menys porten un 10 % d'IVA. A qui afecta, què cal fer, quant representa en diners i com ha de ser la factura.",
+  "molla": "IVA dels pisos turístics",
+  "etiqueta": "Guia",
+  "actualitzada": "Actualitzada el 7 de desembre de 2026",
+  "titol": "L'IVA del 10 % als pisos turístics",
+  "entrada": "Des de l'1 de desembre de 2026, les estades de 30 nits o menys porten IVA. Aquesta guia explica a qui afecta, què cal fer i quant representa en diners.",
+  "index": "En aquesta pàgina",
+  "portada_alt": "Un pis turístic amb una etiqueta del 10 % i una factura",
+  "afecta": {
+    "titol": "T'afecta el 10 %?",
+    "pas": "Pregunta {{n}} de {{total}}",
+    "torna": "Torna a començar",
+    "enrere": "Enrere",
+    "preguntes": {
+      "on": {
+        "text": "On és el pis?",
+        "opcions": [
+          "A la Península o a les Balears",
+          "A les Canàries, Ceuta o Melilla",
+          "Al País Basc o a Navarra"
+        ]
+      },
+      "hotel": {
+        "text": "Prestes serveis d'hotel durant l'estada?",
+        "ajuda": "Esmorzars, neteja o canvi de llençols mentre l'hoste hi és, recepció. La neteja entre un hoste i el següent no hi compta.",
+        "opcions": [
+          "No",
+          "Sí"
+        ]
+      },
+      "visc": {
+        "text": "Vius en aquest pis?",
+        "ajuda": "És a dir, si és la teva residència habitual.",
+        "opcions": [
+          "No",
+          "Sí, és el meu habitatge"
+        ]
+      },
+      "nits": {
+        "text": "Quant duren les estades?",
+        "opcions": [
+          "30 nits o menys",
+          "Més de 30 nits",
+          "N'hi ha de les dues menes"
+        ]
+      }
+    },
+    "resultats": {
+      "si": {
+        "marca": "Sí",
+        "titol": "Les teves estades porten un 10 % d'IVA",
+        "text": "Cal donar-se d'alta a Hisenda, fer una factura a cada estada i presentar l'IVA cada tres mesos.",
+        "enllac": "Què has de fer i quan"
+      },
+      "si_hotel": {
+        "marca": "Sí",
+        "titol": "Totes les estades porten un 10 % d'IVA",
+        "text": "Amb serveis d'hotel, l'IVA s'aplica sempre, sigui quina sigui la durada de les estades. L'alta a Hisenda es fa amb un altre epígraf.",
+        "enllac": "Vegeu «Es presten serveis d'hotel»"
+      },
+      "mixt": {
+        "marca": "En part",
+        "titol": "Les estades curtes sí. Les llargues, no",
+        "text": "Les de 30 nits o menys porten el 10 %. Les de més de 30, no. L'IVA de les despeses només es pot desgravar en part.",
+        "enllac": "Vegeu «Hi ha estades curtes i estades llargues»"
+      },
+      "no_llargues": {
+        "marca": "No",
+        "titol": "Les teves estades no porten IVA",
+        "text": "Les estades de més de 30 nits sense serveis d'hotel continuen exemptes, com fins ara. Si mai n'hi ha una de 30 nits o menys, aquella sí que portarà IVA."
+      },
+      "no_visc": {
+        "marca": "No",
+        "titol": "El teu habitatge no porta IVA",
+        "text": "Si és la teva residència habitual, les estades continuen exemptes. Cal poder acreditar que hi vius."
+      },
+      "no_territori": {
+        "marca": "No",
+        "titol": "Allà no s'aplica l'IVA",
+        "text": "Les Canàries tenen l'IGIC, i Ceuta i Melilla, l'IPSI. Són impostos diferents, amb normes pròpies. Aquest canvi no els afecta."
+      },
+      "foral": {
+        "marca": "Cal consultar-ho",
+        "titol": "Depèn de la teva hisenda foral",
+        "text": "Al País Basc i a Navarra, l'IVA el gestionen les hisendes forals. Habitualment segueixen les normes de l'Estat, però no hem comprovat si ja han incorporat aquest canvi."
+      }
+    }
+  },
+  "any": {
+    "passos": [
+      {
+        "quan": "Una sola vegada",
+        "que": "Alta a Hisenda",
+        "com": "Model 036"
+      },
+      {
+        "quan": "A cada estada",
+        "que": "Una factura",
+        "com": "Amb el 10 % d'IVA"
+      },
+      {
+        "quan": "Cada tres mesos",
+        "que": "Declaració de l'IVA",
+        "com": "Model 303"
+      }
+    ]
+  },
+  "euro": {
+    "trimestre": "Un trimestre d'exemple",
+    "cobrat": "IVA cobrat",
+    "cobrat_nota": "6 estades, 3.300 € cobrats",
+    "despeses": "IVA que es desgrava",
+    "despeses_nota": "De les factures de despeses",
+    "pagar": "A pagar a Hisenda",
+    "pagar_nota": "Amb el model 303",
+    "linies_titol": "D'on surt l'IVA que es desgrava",
+    "linies": [
+      {
+        "nom": "Neteja",
+        "com": "tota la factura"
+      },
+      {
+        "nom": "Reparació",
+        "com": "tota la factura"
+      },
+      {
+        "nom": "Llum",
+        "com": "20 de les 31 nits llogades"
+      }
+    ]
+  },
+  "preus": {
+    "titol": "El mateix pis, dues opcions",
+    "igual": "Es manté el preu",
+    "puja": "S'apuja el preu un 10 %",
+    "hoste": "L'hoste paga",
+    "tu": "Ingrés",
+    "iva": "IVA",
+    "igual_nota": "L'hoste paga el mateix. L'ingrés baixa un 9 %.",
+    "puja_nota": "L'ingrés es manté. L'hoste paga un 10 % més."
+  },
+  "factura": {
+    "titol": "Una factura, peça a peça",
+    "full": {
+      "factura": "Factura",
+      "numero": "A034",
+      "data": "14/12/2026",
+      "de": "De",
+      "emissor": [
+        "Anna Exemple Puig",
+        "NIF 12345678Z",
+        "C/ Major, 1 · 17001 Girona"
+      ],
+      "per_a": "Per a",
+      "hoste": [
+        "John Smith",
+        "Passaport 123456789",
+        "12 High Street, Londres"
+      ],
+      "concepte": "Allotjament",
+      "concepte_detall": "Del 10 al 14 de desembre de 2026 · 4 nits",
+      "taxa": "Taxa turística",
+      "taxa_detall": "2 persones · 4 nits",
+      "base": "Base imposable",
+      "iva": "IVA 10 %",
+      "total": "Total"
+    },
+    "notes": [
+      {
+        "titol": "Número i data",
+        "text": "Correlatius i sense salts. Cada any tornen a començar."
+      },
+      {
+        "titol": "Qui lloga",
+        "text": "Nom, NIF i adreça de qui presenta l'IVA."
+      },
+      {
+        "titol": "L'hoste",
+        "text": "Nom, document i domicili. El passaport és vàlid."
+      },
+      {
+        "titol": "L'estada",
+        "text": "Les dates i l'import total que ha pagat l'hoste, sense restar comissions. L'IVA va inclòs en aquest import."
+      },
+      {
+        "titol": "La taxa turística",
+        "text": "En una línia a part. També porta IVA."
+      },
+      {
+        "titol": "L'IVA, desglossat",
+        "text": "La base, el 10 % i el total, cadascun en una línia."
+      }
+    ]
+  },
+  "preguntes": {
+    "titol": "Preguntes freqüents",
+    "llista": [
+      {
+        "q": "Soc un particular amb un sol pis. També m'afecta?",
+        "a": "Sí. No cal tenir cap empresa ni un nombre mínim de pisos. Si llogues un pis moblat per 30 nits o menys i no hi vius, les estades porten IVA."
+      },
+      {
+        "q": "Només llogo a l'estiu. He de presentar l'IVA tot l'any?",
+        "a": "Sí. El 303 es presenta cada tres mesos, encara que no hi hagi hagut cap hoste. Els trimestres sense estades es presenten sense activitat."
+      },
+      {
+        "q": "Airbnb ja cobra l'IVA per mi?",
+        "a": "No. Airbnb cobra a l'hoste el preu que has fixat i te l'ingressa. L'IVA va inclòs en aquest preu i l'ha de declarar qui lloga."
+      },
+      {
+        "q": "L'hoste és estranger. També porta IVA?",
+        "a": "Sí. El que compta és on és el pis, no d'on ve l'hoste."
+      },
+      {
+        "q": "Cal fer factura encara que l'hoste no la demani?",
+        "a": "Sí. Des de l'1 de desembre de 2026, cada estada de 30 nits o menys ha de tenir la seva factura."
+      },
+      {
+        "q": "M'he de fer autònom?",
+        "a": "No, si no prestes serveis d'hotel ni tens cap persona contractada a jornada completa. L'alta a Hisenda es fa amb el model 036, que no és l'alta a la Seguretat Social."
+      },
+      {
+        "q": "Hostly presenta l'IVA per mi?",
+        "a": "No. Hostly fa la factura de cada estada i prepara l'informe del trimestre. La declaració la presenta el propietari o la seva gestoria."
+      }
+    ]
+  },
+  "fonts": {
+    "titol": "Fonts",
+    "llista": [
+      "Reial decret llei 29/2026, de 6 d'octubre, article 7 (BOE del 7 d'octubre de 2026).",
+      "Les respostes d'una gestoria a les nostres consultes, el desembre de 2026.",
+      "Els formularis oficials d'Hisenda (Censos WEB i el model 303), que hem completat pas a pas."
+    ],
+    "boe": "Text del decret al BOE",
+    "avis": "Aquesta guia és orientativa i no recull totes les particularitats de cada cas. Les altes i les declaracions les presenta cada propietari, que n'és el responsable; Hostly no les presenta ni en respon. Davant de qualsevol dubte, recomanem confirmar-ho amb una gestoria."
+  },
+  "crida": {
+    "sobre": "Amb Hostly",
+    "titol": "L'IVA ha canviat. La teva feina, no.",
+    "text": "Hostly fa la factura de cada estada i calcula l'IVA de cada trimestre. A tu només et queda presentar-lo.",
+    "nota": "Inclòs al pla Complet.",
+    "boto": "Començar",
+    "ajuda": "T'ajudem a gestionar-ho"
+  },
+  "amb_hostly": "Amb Hostly",
+  "hostly": {
+    "sobre": "Així ho fa Hostly",
+    "titol": "Una foto de la factura, i el càlcul ja està fet.",
+    "passos": [
+      "Fas una foto de la factura. Hostly la llegeix.",
+      "Calcula el que desgraves, segons les nits que el pis ha estat llogat.",
+      "A final de trimestre, l'informe ja està preparat."
+    ],
+    "pantalla": {
+      "pujar_titol": "Pujar factura",
+      "pujar_sota": "Llum, aigua, neteja, compres per al pis…",
+      "pujar_boto": "Fer una foto",
+      "factura_nom": "Factura de la llum",
+      "factura_mes": "Desembre de 2026",
+      "factura_total": "Total",
+      "llegint": "Llegint la factura…",
+      "desada": "Desada",
+      "nits": "El pis va estar ocupat 20 de les 31 nits de desembre.",
+      "desgraves": "Amb aquesta factura desgraves",
+      "d_iva": "d'IVA",
+      "trimestre_titol": "4t trimestre 2026",
+      "trimestre_sota": "Es presenta de l'1 al 30 de gener",
+      "toca_pagar": "Et toca pagar d'IVA",
+      "fila_cobrat": "IVA de les estades",
+      "fila_desgraves": "IVA que desgraves",
+      "informe": "Veure el trimestre"
+    }
+  },
+  "guia": {
+    "sobre": "Guia pas a pas",
+    "titol_036": "T'ajudem a donar‑te d'alta a Hisenda.",
+    "titol_303": "T'ajudem a presentar l'IVA.",
+    "titol_tot": "T'ajudem a gestionar‑ho.",
+    "text": "Deixa'ns les teves dades i et truquem. Ho fem amb tu, pas a pas.",
+    "telefon": "El teu telèfon",
+    "boto": "Truqueu-me",
+    "fet": "Fet. Et trucarem per ajudar-te pas a pas.",
+    "tanca": "Tancar"
+  }
+}
