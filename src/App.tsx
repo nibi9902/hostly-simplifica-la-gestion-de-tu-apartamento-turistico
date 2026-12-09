@@ -195,6 +195,7 @@ const App = () => (
               {/* Super Guia */}
               <Route path="guia" element={<Guia />} />
               <Route path="iva-pisos-turisticos" element={<IvaPisosTuristicos />} />
+              <Route path="iva-pisos-turisticos-ad" element={<IvaPisosTuristicos anunci />} />
 
               {/* Comparatives */}
               <Route path="comparativa/chekin" element={<ComparativaChekin />} />

@@ -26,6 +26,7 @@ import DuesManeres from "@/components/iva/DuesManeres";
 import FacturaDibuixada from "@/components/iva/FacturaDibuixada";
 import GuiaAmbTelefon, { type QuinaGuia } from "@/components/iva/GuiaAmbTelefon";
 import Portada from "@/components/iva/Portada";
+import PortaAnunci, { portaOberta } from "@/components/iva/PortaAnunci";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 const PATH = "/iva-pisos-turisticos";
@@ -111,7 +112,11 @@ function Detall({ titol, children }: { titol: string; children: React.ReactNode 
   );
 }
 
-export default function IvaPisosTuristicos() {
+/**
+ * `anunci`: la mateixa pàgina per als anuncis (/iva-pisos-turisticos-ad), borrosa al darrere del
+ * formulari de `PortaAnunci` fins que deixen nom, pisos i telèfon. No s'indexa.
+ */
+export default function IvaPisosTuristicos({ anunci = false }: { anunci?: boolean }) {
   const { t } = useTranslation("iva");
   const { lang } = useLang();
   const empezar = useEmpezar();
@@ -123,6 +128,8 @@ export default function IvaPisosTuristicos() {
   // La finestra del telèfon («T'ajudem a fer-ho, pas a pas»): quina guia s'ha demanat, o cap
   const [guia, setGuia] = useState<QuinaGuia | null>(null);
   const components = useMemo(() => componentsMd(setGuia), []);
+
+  const [oberta, setOberta] = useState(() => !anunci || portaOberta());
 
   const cos = useRef<HTMLElement>(null);
   const { titols, actiu } = useTitols(cos, lang);
@@ -172,6 +179,7 @@ export default function IvaPisosTuristicos() {
       // Indexada des del 09-12-2026 (el Biel). El text només existeix en català (`src/lib/iva.ts`): a /es la
       // canònica és la de /ca. Quan hi hagi el castellà, fora això i `nomesCa` a `scripts/generate-sitemap.ts`.
       nomesCatala
+      noindex={anunci}
       schemas={[
         breadcrumbSchema([
           { name: "Hostly", url: "/" },
@@ -180,6 +188,8 @@ export default function IvaPisosTuristicos() {
         faqPageSchema(preguntes),
       ]}
     >
+      {/* Amb la porta tancada, el darrere no es pot tocar ni llegir amb el lector de pantalla (React 18: `inert` com a text) */}
+      <div {...(oberta ? {} : ({ inert: "", "aria-hidden": true } as Record<string, unknown>))}>
       {/* Entrada: el títol a l'esquerra i el dibuix a la dreta (al mòbil, a sota) */}
       <header className="pt-28 pb-10 bg-gradient-to-b from-[#f0f6ff] to-white">
         <div className="contenidor grid items-center gap-8 lg:grid-cols-12 lg:gap-16">
@@ -278,7 +288,9 @@ export default function IvaPisosTuristicos() {
           <div className="lg:hidden">{ajuda}</div>
         </div>
       </div>
+      </div>
       <GuiaAmbTelefon guia={guia} onTanca={() => setGuia(null)} />
+      {!oberta && <PortaAnunci onObre={() => setOberta(true)} />}
     </PageShell>
   );
 }

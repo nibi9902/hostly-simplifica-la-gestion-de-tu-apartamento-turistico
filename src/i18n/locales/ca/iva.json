@@ -283,5 +283,11 @@
     "boto": "Truqueu-me",
     "fet": "Fet. Et trucarem per ajudar-te pas a pas.",
     "tanca": "Tancar"
+  },
+  "porta": {
+    "sobre": "L'IVA del 10 % als pisos turístics",
+    "titol": "Llegeix la guia sencera",
+    "text": "Deixa'ns el teu nom i el telèfon per llegir-la. Et trucarem per ajudar-te amb l'IVA dels teus pisos.",
+    "boto": "Llegir la guia"
   }
 }
