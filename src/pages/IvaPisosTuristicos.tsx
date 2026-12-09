@@ -169,8 +169,9 @@ export default function IvaPisosTuristicos() {
       title={t("meta_title")}
       description={t("meta_description")}
       path={PATH}
-      // Sense indexar fins que la gestoria doni l'OK (07-12-2026): després, fora això i al mapa del lloc
-      noindex
+      // Indexada des del 09-12-2026 (el Biel). El text només existeix en català (`src/lib/iva.ts`): a /es la
+      // canònica és la de /ca. Quan hi hagi el castellà, fora això i `nomesCa` a `scripts/generate-sitemap.ts`.
+      nomesCatala
       schemas={[
         breadcrumbSchema([
           { name: "Hostly", url: "/" },

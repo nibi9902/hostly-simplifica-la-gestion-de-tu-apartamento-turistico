@@ -13,6 +13,8 @@ interface SEOProps {
   noindex?: boolean;
   /** El contingut només existeix en castellà (articles del blog): a /ca, la canònica és la de /es. */
   nomesCastella?: boolean;
+  /** El contingut només existeix en català (l'IVA dels pisos turístics): a /es, la canònica és la de /ca. */
+  nomesCatala?: boolean;
 }
 
 const LANG_LOCALE: Record<string, string> = {
@@ -29,6 +31,7 @@ export default function SEO({
   schemas = [],
   noindex = false,
   nomesCastella = false,
+  nomesCatala = false,
 }: SEOProps) {
   const { lang } = useLang();
 
@@ -44,13 +47,13 @@ export default function SEO({
   const basePath = path === "/" ? "" : path;
   const hreflangEs = absoluteUrl(`/es${basePath}`);
   const hreflangCa = absoluteUrl(`/ca${basePath}`);
-  // Una pàgina en castellà servida a /ca no és una versió catalana: no es declara com a tal
-  const canonical = nomesCastella ? hreflangEs : url;
+  // Una pàgina en castellà servida a /ca no és una versió catalana (ni al revés): no es declara com a tal
+  const canonical = nomesCastella ? hreflangEs : nomesCatala ? hreflangCa : url;
 
   return (
     <Helmet>
       {/* Idioma de la pàgina (index.html diu «es» per a tothom) */}
-      <html lang={nomesCastella ? "es" : lang} />
+      <html lang={nomesCastella ? "es" : nomesCatala ? "ca" : lang} />
       {/* SEO bàsic */}
       <title>{finalTitle}</title>
       <meta name="description" content={description} />
@@ -58,9 +61,9 @@ export default function SEO({
       <meta name="robots" content={noindex ? "noindex, nofollow" : "index, follow"} />
 
       {/* hreflang — SEO multiidioma */}
-      <link rel="alternate" hrefLang="es-ES" href={hreflangEs} />
+      {!nomesCatala && <link rel="alternate" hrefLang="es-ES" href={hreflangEs} />}
       {!nomesCastella && <link rel="alternate" hrefLang="ca-ES" href={hreflangCa} />}
-      <link rel="alternate" hrefLang="x-default" href={hreflangEs} />
+      <link rel="alternate" hrefLang="x-default" href={nomesCatala ? hreflangCa : hreflangEs} />
 
       {/* Open Graph */}
       <meta property="og:type" content={ogType} />

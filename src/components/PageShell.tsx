@@ -13,6 +13,8 @@ interface PageShellProps {
   schemas?: Array<Record<string, unknown>>;
   /** Pàgines que no han de sortir als cercadors (legals). */
   noindex?: boolean;
+  /** El text només existeix en català: a /es, la canònica és la de /ca (vegeu `SEO`). */
+  nomesCatala?: boolean;
   children: React.ReactNode;
 }
 
@@ -23,6 +25,7 @@ export default function PageShell({
   image,
   schemas = [],
   noindex = false,
+  nomesCatala = false,
   children,
 }: PageShellProps) {
   // Sense `path`, la ruta actual sense el prefix d'idioma (el SEO ja l'hi posa: si no, /es/es/guia)
@@ -37,6 +40,7 @@ export default function PageShell({
         image={image}
         schemas={schemas}
         noindex={noindex}
+        nomesCatala={nomesCatala}
       />
       <SiteHeader />
       <main>{children}</main>

@@ -18,6 +18,8 @@ interface UrlEntry {
   /** Només en castellà: els articles del blog. A /ca surten en castellà amb un avís i la canònica és la
    *  castellana; posar-los al mapa amb hreflang «ca» contradiria la canònica (13-10-2026). */
   nomesEs?: boolean;
+  /** Només en català: l'IVA dels pisos turístics. A /es surt el text català i la canònica és la catalana. */
+  nomesCa?: boolean;
 }
 
 // Llegeix els slugs dels articles del blog
@@ -56,6 +58,7 @@ const basePaths: UrlEntry[] = [
   { loc: '/', changefreq: 'weekly', priority: 1.0 },
 
   { loc: '/guia', changefreq: 'monthly', priority: 0.95 },
+  { loc: '/iva-pisos-turisticos', changefreq: 'weekly', priority: 0.9, nomesCa: true },
   { loc: '/blog', changefreq: 'weekly', priority: 0.9 },
   { loc: '/alternativas', changefreq: 'monthly', priority: 0.8 },
   { loc: '/funcionalidades', changefreq: 'monthly', priority: 0.9 },
@@ -101,13 +104,14 @@ const basePaths: UrlEntry[] = [
 ];
 
 // XML serializer amb hreflang per a cada path en cada idioma
+const idiomesDe = (u: UrlEntry) => (u.nomesEs ? (['es'] as const) : u.nomesCa ? (['ca'] as const) : LANGS);
 const xmlEntries = basePaths.flatMap((u: UrlEntry) =>
-  (u.nomesEs ? (['es'] as const) : LANGS).map((lang) => {
+  idiomesDe(u).map((lang) => {
     const localizedPath = u.loc === '/' ? `/${lang}` : `/${lang}${u.loc}`;
-    const alternates = (u.nomesEs ? (['es'] as const) : LANGS).map(
+    const alternates = idiomesDe(u).map(
       (alt) => `    <xhtml:link rel="alternate" hreflang="${alt === 'ca' ? 'ca-ES' : 'es-ES'}" href="${BASE}${alt === 'es' && u.loc === '/' ? '/es' : `/${alt}${u.loc === '/' ? '' : u.loc}`}"/>`,
     ).join('\n');
-    const xDefault = `    <xhtml:link rel="alternate" hreflang="x-default" href="${BASE}/es${u.loc === '/' ? '' : u.loc}"/>`;
+    const xDefault = `    <xhtml:link rel="alternate" hreflang="x-default" href="${BASE}/${u.nomesCa ? 'ca' : 'es'}${u.loc === '/' ? '' : u.loc}"/>`;
     return (
       `  <url>\n` +
       `    <loc>${BASE}${localizedPath}</loc>\n` +
