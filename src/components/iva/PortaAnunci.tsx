@@ -1,13 +1,15 @@
 /**
  * /iva-pisos-turisticos-ad — la porta de la pàgina de l'IVA per als anuncis (el Biel, 09-12-2026).
  * La pàgina és la mateixa, però es veu borrosa al darrere d'un formulari curt: nom, quants pisos i
- * telèfon. Quan l'envien es desbloqueja i aquell navegador ja no ho torna a demanar.
+ * telèfon. La idea és que el truquem per ajudar-lo (el Biel: «llegir la guia és de mentre que el
+ * truquem»): en enviar-lo, «Fet. Et trucarem…» i el botó per llegir la guia, que la desbloqueja; aquell
+ * navegador ja no ho torna a demanar.
  *
  * El contacte es desa com els altres del web (`web_leads`, origen `guia`, `answers.pagina` =
  * `iva-pisos-turisticos-ad`) i arriba al Biel al moment; a Meta compta com a `Lead`.
  */
 import { useEffect, useState, type FormEvent } from "react";
-import { Minus, Plus } from "lucide-react";
+import { ArrowRight, Check, Minus, Plus } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { LangLink } from "@/i18n/LangLink";
 import { useLang } from "@/i18n/useLang";
@@ -56,6 +58,7 @@ export default function PortaAnunci({ onObre }: { onObre: () => void }) {
 
   const [errors, setErrors] = useState<Errors>({});
   const [desant, setDesant] = useState(false);
+  const [fet, setFet] = useState(false);
 
   // Mentre la porta és tancada, la pàgina del darrere no es mou
   useEffect(() => {
@@ -89,7 +92,7 @@ export default function PortaAnunci({ onObre }: { onObre: () => void }) {
     recordaDades({ phone: tel!, name: nom.trim(), pisos: nPisos });
     track("llamame_enviado", { location: "iva-anunci" });
     try { localStorage.setItem(CLAU_OBERTA, "1"); } catch { /* sense emmagatzematge: s'obre igualment */ }
-    onObre();
+    setFet(true);
   }
 
   // z-[55]: per sobre de la capçalera i per sota de l'avís de galetes (z-[60]), que s'ha de poder acceptar
@@ -107,6 +110,25 @@ export default function PortaAnunci({ onObre }: { onObre: () => void }) {
         <h2 id="porta-titol" className="mt-2 text-2xl font-bold leading-tight tracking-tight text-foreground">
           {t("porta.titol")}
         </h2>
+        {fet ? (
+          <>
+            <p id="porta-text" role="status" className="mt-5 flex items-start gap-3 text-base font-medium leading-relaxed text-foreground">
+              <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#16a34a] text-white">
+                <Check className="h-3.5 w-3.5" strokeWidth={3} aria-hidden="true" />
+              </span>
+              {t("porta.fet")}
+            </p>
+            <button
+              type="button"
+              onClick={onObre}
+              autoFocus
+              className="mt-6 inline-flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-6 text-base font-semibold text-white transition-colors hover:bg-foreground/85"
+            >
+              {t("porta.llegir")} <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </button>
+          </>
+        ) : (
+        <>
         <p id="porta-text" className="mt-2 text-base leading-relaxed text-slate-600">{t("porta.text")}</p>
 
         <form onSubmit={envia} noValidate className="mt-5 flex flex-col gap-3.5">
@@ -177,6 +199,8 @@ export default function PortaAnunci({ onObre }: { onObre: () => void }) {
             <LangLink to="/privacidad" className="underline underline-offset-2">{tEmbut("empezar.datos.privacidad_link")}</LangLink>.
           </p>
         </form>
+        </>
+        )}
       </div>
     </div>
   );
