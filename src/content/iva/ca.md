@@ -60,7 +60,7 @@ La llei posa com a exemples el restaurant, la neteja i el rentat de roba. Compte
 
 La neteja i el canvi de llençols entre un hoste i el següent no es consideren servei d'hotel.
 
-Si se'n presten, totes les estades porten el 10 %, sigui quina sigui la durada, i l'alta a Hisenda es fa amb un altre epígraf. Ho expliquem a [Casos especials](#casos-especials).
+Si se'n presten, totes les estades porten el 10 %, sigui quina sigui la durada, i cal presentar una declaració més cada tres mesos. Ho expliquem a [Casos especials](#casos-especials).
 :::fi
 
 :::detall Hi visc i llogo habitacions, o el llogo quan soc fora
@@ -95,7 +95,7 @@ Tres coses: donar-te d'alta a Hisenda una sola vegada, fer una factura a cada es
 
 Es fa per internet amb el model 036, en un formulari d'Hisenda que es diu «Censos WEB». S'hi declara que llogues un pis i des de quin dia.
 
-- L'epígraf és el **861.1, «Alquiler de viviendas»**, si no prestes serveis d'hotel.
+- L'epígraf és el **685, «Alojamientos turísticos extrahoteleros»**.
 - **No et fas autònom.** El 036 no és l'alta a la Seguretat Social.
 - S'ha de fer abans de la primera estada amb IVA.
 
@@ -129,9 +129,9 @@ En aquest cas no es fa una alta nova, sinó un 036 de modificació per afegir-hi
 :::fi
 
 :::detall He de pagar autònoms o presentar alguna altra declaració?
-Amb l'epígraf 861.1 i sense cap persona contractada a jornada completa, no. No hi ha quota d'autònoms ni pagaments a compte de la renda (el model 130).
+Sense serveis d'hotel i sense cap persona contractada a jornada completa, no. No hi ha quota d'autònoms ni pagaments a compte de la renda (el model 130). El formulari de l'alta hi apunta sol els «Pagos fraccionados», però el model 130 no s'ha de presentar.
 
-Si prestes serveis d'hotel, és diferent: l'epígraf és el 685 i Hisenda t'inclou també als pagaments a compte de la renda, cada tres mesos.
+Si prestes serveis d'hotel, és diferent: cal presentar també els pagaments a compte de la renda (el model 130), cada tres mesos.
 :::fi
 
 :::detall I si un trimestre no tinc cap hoste?
@@ -270,8 +270,7 @@ Exemple: si el 80 % dels ingressos provenen d'estades amb IVA, es pot desgravar 
 Esmorzars, neteja o canvi de llençols durant l'estada, recepció.
 
 - Totes les estades porten el 10 %, sigui quina sigui la durada.
-- L'epígraf és el **685**, no el 861.1.
-- Hisenda inclou també els pagaments a compte de la renda (el model 130, cada tres mesos).
+- Cal presentar també els pagaments a compte de la renda (el model 130, cada tres mesos).
 
 ### Reserves cobrades abans de l'1 de desembre
 

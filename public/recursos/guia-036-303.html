@@ -316,13 +316,14 @@ footer{font-size:.84rem}
 
     <div class="qi">
       <b>Ofereixes serveis d'hotel durant l'estada?</b>
-      <div class="opts" data-q="q036_epi"></div>
+      <div class="opts" data-q="q036_hotel"></div>
       <details class="mes"><summary>Més detall: què són i què canvia</summary><div class="mes-body">
         <p>Serveis d'hotel vol dir atendre l'hoste més enllà de deixar-li el pis: recepció, neteja o canvi de roba durant l'estada, esmorzar o altres àpats. Netejar i canviar la roba a l'entrada i a la sortida no compta, i les reparacions tampoc.</p>
         <ul>
-          <li><b>No</b> (el cas normal): epígraf <b>861.1 · Alquiler de viviendas</b>. Només t'apunta a l'IVA. No fas el model 130.</li>
-          <li><b>Sí</b>: epígraf <b>685 · Alojamientos turísticos extrahoteleros</b>. Hisenda ho tracta com un negoci: a més del 303, cada trimestre fas el model 130.</li>
+          <li><b>No</b> (el cas normal): no fas el model 130.</li>
+          <li><b>Sí</b>: Hisenda ho tracta com un negoci: a més del 303, cada trimestre fas el model 130.</li>
         </ul>
+        <p>L'alta es fa igual en tots dos casos, amb l'epígraf <b>685 · Alojamientos turísticos extrahoteleros</b>.</p>
       </div></details>
     </div>
     <button class="reset" type="button" data-reset="036">Torna a les respostes de l'inici</button>
@@ -344,7 +345,7 @@ footer{font-size:.84rem}
       <ol>
         <li>A la pàgina del model 036, entra a «Modelo 036. Cumplimentación y presentación telemática» (el formulari complet, no el de Censos WEB).</li>
         <li>Marca que és una modificació, no una alta.</li>
-        <li>A la pàgina de les activitats, afegeix-ne una de nova: epígraf <span class="k">861.1</span> (el <span class="k">685</span> si fas serveis d'hotel), amb l'adreça del pis i la data d'inici (<span class="k">01/12/2026</span>).</li>
+        <li>A la pàgina de les activitats, afegeix-ne una de nova: epígraf <span class="k">685</span>, amb l'adreça del pis i la data d'inici (<span class="k">01/12/2026</span>).</li>
         <li>A la part de l'IVA, comprova que hi ets d'alta i que el presentes cada trimestre. Si l'altra feina no tenia IVA, l'has d'afegir.</li>
         <li>Valida, envia i guarda el PDF.</li>
       </ol>
@@ -358,7 +359,7 @@ footer{font-size:.84rem}
     <details class="mes"><summary>Més detall: com es fa</summary><div class="mes-body">
       <ol>
         <li>Si la comunitat encara no té NIF, primer s'ha de demanar, amb un contracte signat per tots que digui el percentatge de cadascú.</li>
-        <li>El 036 es fa a nom de la comunitat, amb el formulari complet («Modelo 036. Cumplimentación y presentación telemática»): activitat <span class="k">861.1</span> (o <span class="k">685</span> amb serveis d'hotel), adreça del pis i IVA cada trimestre.</li>
+        <li>El 036 es fa a nom de la comunitat, amb el formulari complet («Modelo 036. Cumplimentación y presentación telemática»): activitat <span class="k">685</span>, adreça del pis i IVA cada trimestre.</li>
         <li>Cada trimestre, la comunitat presenta un sol 303 amb tot el pis.</li>
         <li>A la renda, cadascú declara la seva part.</li>
       </ol>
@@ -377,8 +378,7 @@ footer{font-size:.84rem}
           <h3>Prepara-ho</h3>
           <ul class="do">
             <li><span>La teva Cl@ve o el certificat digital.</span></li>
-            <li data-if="q036_epi=685"><span>Del pis: el codi postal, el carrer, el número, el pis i la porta, els metres i la referència cadastral. Quan el formulari te la demani, t'expliquem com trobar-la.</span></li>
-            <li data-if="q036_epi=8611"><span>El municipi on és el pis.</span></li>
+            <li><span>Del pis: el codi postal, el carrer, el número, el pis i la porta, els metres i la referència cadastral. Quan el formulari te la demani, t'expliquem com trobar-la.</span></li>
           </ul>
         </div>
         <details class="mes"><summary>Més detall</summary><div class="mes-body">
@@ -436,8 +436,7 @@ footer{font-size:.84rem}
       <div class="step">
         <div class="num" aria-hidden="true"></div>
         <div class="txt">
-          <h3 data-if="q036_epi=685">Afegeix l'activitat 685</h3>
-          <h3 data-if="q036_epi=8611">Afegeix l'activitat 861.1</h3>
+          <h3>Afegeix l'activitat 685</h3>
         </div>
         <div class="pf">
           <div class="pf-pas">
@@ -448,29 +447,21 @@ footer{font-size:.84rem}
             <p class="pf-t"><span>Fes clic a <span class="bn go">Buscador de actividades</span>. S'obre una pestanya nova.</span></p>
             <figure class="shot"><div class="img"><img src="passos-036-303/img/c036_05_nueva.png" alt="Finestra Nueva actividad amb el botó Buscador de actividades en vermell" loading="lazy"></div></figure>
           </div>
-          <div class="pf-pas" data-if="q036_epi=685">
+          <div class="pf-pas">
             <p class="pf-t"><span>Escriu <span class="k">685</span> i fes clic a <span class="bn go">Buscar</span>.</span></p>
             <figure class="shot"><div class="img"><img src="passos-036-303/img/c036_06_buscador.png" alt="Buscador d'activitats: 685 i el botó Buscar en vermell" loading="lazy"></div></figure>
           </div>
-          <div class="pf-pas" data-if="q036_epi=685">
+          <div class="pf-pas">
             <p class="pf-t"><span>Fes clic a <span class="bn go">Seleccionar</span>. La pestanya es tanca sola.</span></p>
             <figure class="shot"><div class="img"><img src="passos-036-303/img/c036_07_685.png" alt="Resultat: epígraf 685, Alojamientos turísticos extrahoteleros, amb Seleccionar en vermell" loading="lazy"></div></figure>
           </div>
-          <div class="pf-pas" data-if="q036_epi=8611">
-            <p class="pf-t"><span>Escriu <span class="k">861</span> i fes clic a <span class="bn go">Buscar</span>.</span></p>
-            <figure class="shot"><div class="img"><img src="passos-036-303/img/c036_x861_06.png" alt="Buscador d'activitats: 861 i el botó Buscar en vermell" loading="lazy"></div></figure>
-          </div>
-          <div class="pf-pas" data-if="q036_epi=8611">
-            <p class="pf-t"><span>Al primer, <q>861.1 · Alquiler de viviendas</q>, fes clic a <span class="bn go">Seleccionar</span>. La pestanya es tanca sola.</span></p>
-            <figure class="shot"><div class="img"><img src="passos-036-303/img/c036_x861_07.png" alt="Resultat: epígraf 861.1, Alquiler de viviendas, amb Seleccionar en vermell" loading="lazy"></div></figure>
-          </div>
         </div>
-        <details class="mes"><summary>Més detall: 861.1 o 685</summary><div class="mes-body">
-          <p>Aquest número diu a què et dediques. Sense serveis d'hotel, el 861.1 («Alquiler de viviendas»): només t'apunta a l'IVA. Amb serveis d'hotel, el 685 («Alojamientos turísticos extrahoteleros»), que porta també el model 130 cada trimestre.</p>
+        <details class="mes"><summary>Més detall: què és el 685</summary><div class="mes-body">
+          <p>Aquest número diu a Hisenda a què et dediques. El 685, «Alojamientos turísticos extrahoteleros», és el dels pisos turístics.</p>
         </div></details>
       </div>
 
-      <div class="step" data-if="q036_epi=685">
+      <div class="step">
         <div class="num" aria-hidden="true"></div>
         <div class="txt">
           <h3>Busca el carrer del pis</h3>
@@ -494,7 +485,7 @@ footer{font-size:.84rem}
         </div>
       </div>
 
-      <div class="step" data-if="q036_epi=685">
+      <div class="step">
         <div class="num" aria-hidden="true"></div>
         <div class="txt">
           <h3>Completa les dades del pis</h3>
@@ -535,38 +526,13 @@ footer{font-size:.84rem}
         </div></details>
       </div>
 
-      <div class="step" data-if="q036_epi=8611">
-        <div class="num" aria-hidden="true"></div>
-        <div class="txt">
-          <h3>Posa el municipi del pis</h3>
-          <p class="why">Amb el 861.1 Hisenda no demana l'adreça del pis, només el municipi.</p>
-        </div>
-        <div class="pf">
-          <div class="pf-pas">
-            <p class="pf-t"><span>Les dades del 861.1 ja s'han omplert soles. A sota, fes clic a <span class="bn go">Alta</span>.</span></p>
-            <figure class="shot"><div class="img"><img src="passos-036-303/img/c036_x861_08.png" alt="Activitat 861.1 omplerta en blau i el botó Alta en vermell" loading="lazy"></div></figure>
-          </div>
-          <div class="pf-pas">
-            <p class="pf-t"><span><q>Fecha de alta</q>: <span class="k">01/12/2026</span>. Tria la província i el municipi. Fes clic a <span class="bn go">Guardar</span>.</span></p>
-            <figure class="shot"><div class="img"><img src="passos-036-303/img/c036_x861_09.png" alt="Data, província i municipi en vermell, i Guardar" loading="lazy"></div><figcaption>Dades d'exemple.</figcaption></figure>
-          </div>
-          <div class="pf-pas">
-            <p class="pf-t"><span>A la finestra de l'activitat, fes clic a <span class="bn go">Guardar</span>.</span></p>
-            <figure class="shot"><div class="img"><img src="passos-036-303/img/c036_x861_10.png" alt="Activitat amb el municipi afegit en blau i Guardar en vermell" loading="lazy"></div></figure>
-          </div>
-          <div class="pf-pas">
-            <p class="pf-t"><span>Ha de quedar així. Fes clic a <span class="bn go">Para continuar…</span>.</span></p>
-            <figure class="shot"><div class="img"><img src="passos-036-303/img/c036_x861_11.png" alt="Pestanya Actividades amb el 861.1 afegit en blau i l'enllaç per continuar en vermell" loading="lazy"></div></figure>
-          </div>
-        </div>
-      </div>
 
       <div class="step">
         <div class="num" aria-hidden="true"></div>
         <div class="txt">
           <h3>Contesta les preguntes</h3>
         </div>
-        <div class="pf" data-if="q036_epi=685">
+        <div class="pf">
           <div class="pf-pas">
             <p class="pf-t"><span><q>¿realiza exclusivamente operaciones no sujetas o exentas?</q> → <b>NO</b>. Fes clic a <span class="bn go">Continuar</span>.</span></p>
             <figure class="shot"><div class="img"><img src="passos-036-303/img/c036_17_preguntas.png" alt="Preguntas previas del 685: NO i Continuar en vermell" loading="lazy"></div><figcaption>El text d'Hisenda ja parla de la norma nova dels 30 dies.</figcaption></figure>
@@ -576,24 +542,10 @@ footer{font-size:.84rem}
             <figure class="shot"><div class="img"><img src="passos-036-303/img/c036_18_caja.png" alt="Criterio de caja NO, renuncia NO i Aceptar en vermell" loading="lazy"></div></figure>
           </div>
         </div>
-        <div class="pf" data-if="q036_epi=8611">
-          <div class="pf-pas">
-            <p class="pf-t"><span><q>¿realiza exclusivamente operaciones no sujetas o exentas?</q> → <b>NO</b>.</span></p>
-            <p class="pf-t"><span><q>¿…cuenta con al menos una persona empleada…?</q> → <b data-if="q036_treb=no">NO</b><b data-if="q036_treb=si">SÍ</b>. Fes clic a <span class="bn go">Continuar</span>.</span></p>
-            <figure class="shot"><div class="img"><img src="passos-036-303/img/c036_x861_17.png" alt="Preguntas previas del 861.1: NO, NO i Continuar en vermell" loading="lazy"></div></figure>
-          </div>
-          <div class="pf-pas">
-            <p class="pf-t"><span><q>¿…criterio de caja?</q> → <b>NO</b>.</span></p>
-            <p class="pf-t" data-if="q036_treb=si"><span>Com que tens algú contractat, surt una pregunta més: <q>¿Desea renunciar a la modalidad simplificada…?</q> → <b>NO</b>.</span></p>
-            <p class="pf-t"><span>Fes clic a <span class="bn go">Aceptar</span>.</span></p>
-            <figure class="shot"><div class="img"><img src="passos-036-303/img/c036_x861_18.png" alt="Criterio de caja NO i Aceptar en vermell" loading="lazy"></div></figure>
-          </div>
-        </div>
         <details class="mes"><summary>Més detall: què vol dir cada pregunta</summary><div class="mes-body">
           <p><b>«Operaciones no sujetas o exentas»:</b> pregunta si tot el que fas és sense IVA. Des de l'1 de desembre les estades de 30 nits o menys porten IVA, per tant NO.</p>
-          <p data-if="q036_epi=8611"><b>«Persona empleada»:</b> algú amb contracte de treball a jornada completa que es dedica al lloguer. La neteja o un gestor que et fan factura no compten.</p>
           <p><b>«Criterio de caja»:</b> una manera especial de pagar l'IVA quan cobres en lloc de quan factures. Amb els pisos turístics normalment cobres abans o el mateix dia, i complica els papers. Per això NO.</p>
-          <p data-if="q036_epi=685"><b>«Renunciar a la modalidad simplificada»:</b> és sobre com es calcula la renda. Deixa-ho en NO.</p>
+          <p><b>«Renunciar a la modalidad simplificada»:</b> és sobre com es calcula la renda. Deixa-ho en NO.</p>
         </div></details>
       </div>
 
@@ -601,34 +553,22 @@ footer{font-size:.84rem}
         <div class="num" aria-hidden="true"></div>
         <div class="txt">
           <h3>Mira què t'ha posat</h3>
-          <ul class="do" data-if="q036_epi=685">
+          <ul class="do">
             <li><span>IVA: <b>«Régimen general»</b>. Està bé.</span></li>
-            <li><span>Renda: <b>«Estimación Directa Simplificada»</b> i <b>«Pagos fraccionados»</b>. Amb serveis d'hotel és correcte.</span></li>
+            <li><span>Renda: <b>«Estimación Directa Simplificada»</b> i <b>«Pagos fraccionados»</b>. Surten sols i no es poden treure.</span></li>
+            <li data-if="q036_hotel=no&q036_treb=no"><span><b>El model 130 no l'has de presentar</b>, encara que aquí hi surti.</span></li>
           </ul>
-          <ul class="do" data-if="q036_epi=8611">
-            <li><span>IVA: <b>«Régimen general»</b>. Està bé.</span></li>
-            <li data-if="q036_treb=no"><span>Renda: no hi surt res. Està bé: no fas el model 130.</span></li>
-            <li data-if="q036_treb=si"><span>Renda: hi surten <b>«Pagos fraccionados»</b>. Amb algú contractat és normal.</span></li>
-          </ul>
-          <p class="alerta" data-if="q036_epi=685"><b>A part del 303, cada trimestre hauràs de fer el model 130</b> (un pagament a compte de la renda). Demana a la gestoria com fer-lo.</p>
-          <p class="alerta" data-if="q036_epi=8611&q036_treb=si"><b>A part del 303, cada trimestre hauràs de fer el model 130</b> (un pagament a compte de la renda). Demana a la gestoria com fer-lo.</p>
+          <p class="alerta" data-if="q036_hotel=si"><b>A part del 303, cada trimestre hauràs de fer el model 130</b> (un pagament a compte de la renda). Demana a la gestoria com fer-lo.</p>
+          <p class="alerta" data-if="q036_hotel=no&q036_treb=si"><b>A part del 303, cada trimestre hauràs de fer el model 130</b> (un pagament a compte de la renda). Demana a la gestoria com fer-lo.</p>
         </div>
-        <figure class="shot" data-if="q036_epi=685">
+        <figure class="shot">
           <div class="img"><img src="passos-036-303/img/c036_19_regimenes.png" alt="Regímenes aplicables amb el 685: IVA règim general i IRPF amb pagaments fraccionats, en blau" loading="lazy"></div>
-          <figcaption>Formulari oficial amb el 685: tot surt sol.</figcaption>
-        </figure>
-        <figure class="shot" data-if="q036_epi=8611&q036_treb=no">
-          <div class="img"><img src="passos-036-303/img/c036_x861_19.png" alt="Regímenes aplicables amb el 861.1: només IVA règim general, en blau" loading="lazy"></div>
-          <figcaption>Formulari oficial amb el 861.1, sense ningú contractat.</figcaption>
-        </figure>
-        <figure class="shot" data-if="q036_epi=8611&q036_treb=si">
-          <div class="img"><img src="passos-036-303/img/c036_x861_19si.png" alt="Regímenes aplicables amb el 861.1 i una persona contractada: IVA règim general i IRPF amb pagaments fraccionats, en blau" loading="lazy"></div>
-          <figcaption>Formulari oficial amb el 861.1 i algú contractat.</figcaption>
+          <figcaption>Formulari oficial: tot surt sol.</figcaption>
         </figure>
         <details class="mes"><summary>Més detall</summary><div class="mes-body">
           <p>«Régimen general» és la manera de l'IVA que t'explica aquesta guia: cobres el 10 % als hostes i cada 3 mesos pagues la diferència amb l'IVA de les teves factures.</p>
-          <p>«Pagos fraccionados» vol dir pagar una part de la renda cada 3 mesos amb el model 130. La llei diu que llogar pisos només és un negoci a la renda si tens algú contractat a jornada completa o si fas serveis d'hotel.</p>
-          <p>Ho hem provat al formulari real: amb el 685, la renda s'hi posa sola i no es pot treure. Amb el 861.1, si no tens ningú contractat, només hi posa l'IVA.</p>
+          <p>«Pagos fraccionados» vol dir pagar una part de la renda cada 3 mesos amb el model 130. Llogar pisos només és un negoci a la renda si tens algú contractat a jornada completa o si fas serveis d'hotel: si no és el teu cas, el 130 no l'has de presentar.</p>
+          <p>Ho hem provat al formulari real: amb el 685, la renda s'hi posa sola i no es pot treure.</p>
         </div></details>
       </div>
 
@@ -746,14 +686,6 @@ footer{font-size:.84rem}
     </div>
 
     <div class="qi">
-      <b>Quin número d'activitat vas posar al 036?</b>
-      <div class="opts" data-q="q303_epi"></div>
-      <details class="mes"><summary>Més detall</summary><div class="mes-body">
-        <p>És el número que surt a l'alta d'Hisenda (el 036). Normalment el 861.1 («Alquiler de viviendas»); el 685 («Alojamientos turísticos extrahoteleros») només si fas serveis d'hotel. Només canvia el que poses a la declaració del gener.</p>
-      </div></details>
-    </div>
-
-    <div class="qi">
       <b>A més del pis, treballes pel teu compte o tens una empresa?</b>
       <div class="opts" data-q="q303_altra"></div>
       <details class="mes"><summary>Més detall</summary><div class="mes-body">
@@ -837,7 +769,7 @@ footer{font-size:.84rem}
       </div>
       <div class="pf">
         <div class="pf-pas">
-          <p class="pf-t"><span>Mira que surti l'activitat <span class="k" data-if="q303_epi=685">685</span><span class="k" data-if="q303_epi=8611">861.1</span>. Fes clic a <span class="bn go">Continuar con la Presentación modelo 303</span>.</span></p>
+          <p class="pf-t"><span>Mira que surti l'activitat <span class="k">685</span>. Fes clic a <span class="bn go">Continuar con la Presentación modelo 303</span>.</span></p>
           <figure class="shot petita"><div class="img"><img src="passos-036-303/img/aeat_303_ventana_censal.png" alt="Ventana censal IVA amb el botó Continuar con la Presentación modelo 303" loading="lazy"></div><figcaption>Captura de l'ajuda oficial d'Hisenda. Les activitats són d'un altre exemple.</figcaption></figure>
         </div>
         <div class="pf-pas">
@@ -949,11 +881,8 @@ footer{font-size:.84rem}
       <div class="pf">
         <div class="pf-pas">
           <p class="pf-t"><span>Surten unes pàgines més. A <q>Principal</q>, fes clic al llapis.</span></p>
-          <p class="pf-t" data-if="q303_epi=685"><span>Tria la clau <span class="k">A03</span> i escriu <span class="k">685</span>. Fes clic a <span class="bn">Aceptar</span>.</span></p>
-          <p class="pf-t" data-if="q303_epi=8611"><span>Tria la clau <span class="k">A01</span> i escriu <span class="k">861.1</span>. Fes clic a <span class="bn">Aceptar</span>.</span></p>
-          <figure class="shot" data-if="q303_epi=685"><div class="img"><img src="passos-036-303/img/303_390_actividad.png" alt="Activitat principal: Alojamientos turísticos extrahoteleros, clau A03, epígraf 685, amb el llapis en vermell" loading="lazy"></div><figcaption>L'activitat principal.</figcaption></figure>
-          <figure class="shot petita" data-if="q303_epi=8611"><div class="img"><img src="passos-036-303/img/303_390_861_finestra.png" alt="Finestra Actividad: clau A01, epígraf 861.1 i el botó Aceptar en vermell" loading="lazy"></div><figcaption>Formulari oficial del 303: clau A01 i epígraf 861.1.</figcaption></figure>
-          <figure class="shot" data-if="q303_epi=8611"><div class="img"><img src="passos-036-303/img/303_390_actividad_861.png" alt="Activitat principal: Alquiler de viviendas, clau A01, epígraf 861.1, en blau" loading="lazy"></div><figcaption>Ha de quedar així.</figcaption></figure>
+          <p class="pf-t"><span>Tria la clau <span class="k">A03</span> i escriu <span class="k">685</span>. Fes clic a <span class="bn">Aceptar</span>.</span></p>
+          <figure class="shot"><div class="img"><img src="passos-036-303/img/303_390_actividad.png" alt="Activitat principal: Alojamientos turísticos extrahoteleros, clau A03, epígraf 685, amb el llapis en vermell" loading="lazy"></div><figcaption>L'activitat principal.</figcaption></figure>
         </div>
         <div class="pf-pas">
           <p class="pf-t"><span>Casella <span class="k">80</span>: <span class="val-calc" data-c="c80" data-def="les estades amb IVA de tot l'any, sense IVA"></span>.</span></p>
@@ -965,7 +894,7 @@ footer{font-size:.84rem}
       </div>
       <details class="mes"><summary>Més detall</summary><div class="mes-body">
         <p>Aquestes pàgines substitueixen el 390, el resum de l'any. Si et dones de baixa abans del desembre, no hi ha declaració del gener i el resum es fa a part, amb el model 390.</p>
-        <p data-if="q303_epi=685">Al formulari, el 685 només entra amb la clau A03; amb la A01 (la d'arrendadors) diu que no és vàlid.</p>
+        <p>Al formulari, el 685 només entra amb la clau A03; amb la A01 (la d'arrendadors) diu que no és vàlid.</p>
         <p><b>La 80</b> és la suma de les caselles 04 de les quatre declaracions de l'any. El 2026 només hi ha el desembre, per tant és el mateix que la 04 d'ara.</p>
         <p><b>La 83</b> són les estades sense IVA. Per al 2026 encara està per confirmar si hi van les estades de gener a novembre, quan encara no hi havia IVA.</p>
       </div></details>
@@ -1086,17 +1015,16 @@ footer{font-size:.84rem}
     q036_altra: [['no', 'No'], ['si', 'Sí']],
     q036_treb: [['no', 'No'], ['si', 'Sí']],
     q036_prop: [['meu', 'Només meu'], ['mitges', 'A mitges amb una altra persona'], ['cb', 'D’una comunitat de bienes']],
-    q036_epi: [['8611', 'No'], ['685', 'Sí']],
-    q303_epi: [['8611', '861.1 (sense serveis d’hotel)'], ['685', '685 (amb serveis d’hotel)']],
+    q036_hotel: [['no', 'No'], ['si', 'Sí']],
     q303_quan: [['gener', 'La del gener (octubre a desembre)'], ['abril', 'La d’abril (gener a març)'], ['juliol', 'La de juliol (abril a juny)'], ['octubre', 'La d’octubre (juliol a setembre)']],
     q303_hostes: [['si', 'Sí'], ['no', 'No']],
     q303_prop: [['meu', 'Només meu'], ['mitges', 'A mitges']],
     q303_altra: [['no', 'No'], ['si', 'Sí']],
     q303_llarga: [['no', 'No'], ['si', 'Sí']]
   };
-  var DEF = { q036_viu: 'no', q036_altra: 'no', q036_treb: 'no', q036_prop: 'meu', q036_epi: '8611', q303_epi: '8611',
+  var DEF = { q036_viu: 'no', q036_altra: 'no', q036_treb: 'no', q036_prop: 'meu', q036_hotel: 'no',
     q303_quan: 'gener', q303_hostes: 'si', q303_prop: 'meu', q303_altra: 'no', q303_llarga: 'no', q303_roi: 'no' };
-  var CLAU = 'pas-a-pas-036-303-v2';
+  var CLAU = 'pas-a-pas-036-303-v3';
   var st = {}, nums = {};
   try { var g = JSON.parse(localStorage.getItem(CLAU) || '{}'); st = g.st || {}; nums = g.nums || {}; } catch (e) {}
   Object.keys(DEF).forEach(function (k) { if (!st[k]) st[k] = DEF[k]; });
