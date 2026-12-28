@@ -59,24 +59,12 @@
       "nota": "Et portem a app.hostlylabs.com. Si t'encalles, et truquem."
     },
     "demo": {
-      "titulo": "Genial, {{nombre}}. T'ajudem a connectar-ho tot.",
-      "subtitulo": "Perquè et funcioni bé des del primer dia, ho deixem a punt amb tu en una trucada: mirem els teus pisos i connectem Airbnb i Booking.",
-      "dia": "Tria el dia",
-      "hora": "Tria l'hora",
-      "zona": "Hora d'Espanya peninsular",
-      "boton": "Reservar la trucada",
-      "boton_falta": "Tria dia i hora",
-      "hecho_titulo": "Apuntat, {{nombre}}: {{dia}} a les {{hora}}.",
-      "hecho_texto": "T'ho confirmem per WhatsApp.",
-      "mientras": "Mentrestant, si vols, crea el teu compte: el deixarem a punt a la trucada.",
-      "mientras_boton": "Crear el meu compte",
-      "cambiar": "Canviar l'hora",
-      "titulo_sense_nom": "Genial. T'ajudem a connectar-ho tot.",
       "ara": "Truqueu-me ara",
       "ara_nota": "Et truquem d'aquí a uns minuts al {{telefon}}.",
-      "o_dia": "Prefereixo triar un dia",
       "dema": "Truqueu-me demà",
-      "dema_nota": "Ara no hi som. Et truquem demà al matí al {{telefon}}."
+      "dema_nota": "Ara no hi som. Et truquem demà al matí al {{telefon}}.",
+      "mientras": "Mentrestant, si vols, crea el teu compte: el deixarem a punt a la trucada.",
+      "mientras_boton": "Crear el meu compte"
     },
     "costat": {
       "titulo": "Com funciona",
@@ -100,14 +88,22 @@
         "Suport en castellà i català"
       ]
     },
+    "trucarem": {
+      "titulo": "Fet, {{nombre}}. Et trucarem.",
+      "titulo_sense_nom": "Fet. Et trucarem.",
+      "texto": "Serà al {{telefon}}. A la trucada mirem els teus pisos i connectem Airbnb i Booking, perquè et funcioni bé des del primer dia.",
+      "ara_nota": "Si et va bé ara, et truquem d'aquí a uns minuts.",
+      "dema_nota": "Ara no hi som. Et truquem demà al matí."
+    },
     "trucant": {
       "titulo": "Et truquem ara, {{nombre}}.",
       "titulo_sense_nom": "Et truquem ara.",
-      "texto": "D'aquí a uns minuts, al {{telefon}}. Si no és bon moment, tria'n un altre.",
-      "cambiar": "Triar un altre moment",
-      "titulo_dema": "Et truquem demà, {{nombre}}.",
-      "titulo_dema_sense_nom": "Et truquem demà.",
-      "texto_dema": "Al matí, al {{telefon}}. Si et va millor un altre moment, tria'l."
+      "texto": "D'aquí a uns minuts, al {{telefon}}."
+    },
+    "trucant_dema": {
+      "titulo": "Et truquem demà, {{nombre}}.",
+      "titulo_sense_nom": "Et truquem demà.",
+      "texto": "Al matí, al {{telefon}}."
     }
   },
   "calcula": {

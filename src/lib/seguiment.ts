@@ -183,7 +183,7 @@ export function paginaVista(): void {
 /**
  * Els moments que interessen per als anuncis. Només el nom de l'esdeveniment: res de dades
  * personals. Lead = ha deixat el telèfon (/empezar, calculadora o «Llámame»); Schedule = ha
- * triat hora per a la demo.
+ * demanat la trucada amb «Llamadme ahora» (des del 28-12 no es tria hora).
  */
 const META: Record<string, { estandard?: string; propi?: string }> = {
   empezar_datos: { estandard: "Lead" },

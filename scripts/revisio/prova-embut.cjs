@@ -58,41 +58,40 @@ const BASE = process.env.REVISIO_BASE || 'http://127.0.0.1:8094';
     ok(`${nom} · el pas 1 recorda d'on venia`, crides[0]?.p_dades?.page === '/es/precios' || w < 1024);
     ok(`${nom} · el pas 1 desa els pisos (3)`, crides[0]?.p_dades?.answers?.pisos === 3);
     await p.screenshot({ path: `${OUT}/${nom}-empezar-2.png`, fullPage: true });
-    // 4. Complet → «Te ayudamos a conectarlo todo»: o et truquen ara o tries dia, i sempre es pot tornar enrere
+    // 4. Complet → «Te llamaremos»: sense triar dia ni hora (el Biel, 28-12), i «Llamadme ahora» per a qui la vol ja
     await p.click('text=Hostly completo');
-    await p.waitForSelector('text=Te ayudamos a conectarlo todo.');
+    await p.waitForSelector('text=Listo, Marta. Te llamaremos.');
     await p.waitForTimeout(400);
-    ok(`${nom} · el pas 2 desa el pla`, crides.some((c) => c.p_dades?.plan === 'completo'));
-    ok(`${nom} · el pas de la trucada no parla de cap «demo»`, !/demo/i.test(await p.locator('main').innerText()));
-    await p.screenshot({ path: `${OUT}/${nom}-empezar-3-demo.png`, fullPage: true });
+    const pla = crides.filter((c) => c.p_dades?.plan === 'completo').pop();
+    ok(`${nom} · el pas 2 desa el pla, sense cap hora`, !!pla && !('demo_slot' in pla.p_dades));
+    const final = await p.locator('main section').innerText(); // sense la columna «Cómo funciona»
+    ok(`${nom} · al final no es tria dia ni hora ni es parla de cap «demo»`, !/demo|elige|elegir|reservar/i.test(final) && (await p.locator('[role=radiogroup]').count()) === 0);
+    ok(`${nom} · diu a quin número trucarem (612 34 56 78)`, final.includes('612 34 56 78'));
+    await p.screenshot({ path: `${OUT}/${nom}-empezar-3-trucarem.png`, fullPage: true });
     // De 9 a 21 (Madrid) diu «Llamadme ahora»; de nit, «Llamadme mañana» (els dos casos, amb l'hora fixada, al final)
     await p.click('text=/Llamadme (ahora|mañana)/');
     await p.waitForSelector('text=/Te llamamos (ahora|mañana),/');
     const ara = crides.find((c) => ['ara', 'demà'].includes(c.p_dades?.answers?.trucar));
     ok(`${nom} · «Llamadme» desa la trucada (${ara?.p_dades?.answers?.trucar} · ${ara?.p_dades?.demo_slot ?? '—'})`, !!ara?.p_dades?.demo_slot && ara.p_dades.plan === 'completo');
-    ok(`${nom} · el número es llegeix bé (612 34 56 78)`, (await p.locator('main').innerText()).includes('612 34 56 78'));
+    await p.waitForTimeout(400);
     await p.screenshot({ path: `${OUT}/${nom}-empezar-3-ara.png`, fullPage: true });
     await p.click('text=Atrás');
-    await p.waitForSelector('text=Te ayudamos a conectarlo todo.');
+    await p.waitForSelector('text=Listo, Marta. Te llamaremos.');
     await p.click('text=Atrás');
     await p.waitForSelector('text=¿Qué quieres que haga Hostly por ti?');
     ok(`${nom} · des de la trucada, «Atrás» torna fins al pla`, true);
-    await p.click('text=Hostly completo');
-    await p.waitForSelector('text=Prefiero elegir un día');
-    await p.click('text=Prefiero elegir un día');
-    await p.waitForSelector('[role=radiogroup]');
-    const dies = p.locator('[role=radiogroup] >> nth=0 >> [role=radio]');
-    await dies.nth(1).click();
-    await p.locator('[role=radiogroup] >> nth=1 >> [role=radio]').first().click();
-    await p.waitForTimeout(200);
-    await p.screenshot({ path: `${OUT}/${nom}-empezar-3-demo-triat.png`, fullPage: true });
-    await p.click('text=Reservar la llamada');
-    await p.waitForSelector('text=Apuntado,');
+    // Si el pla no es desa, no es promet cap trucada: ho diu i es queda al pas
     await p.waitForTimeout(400);
-    // la reserva amb dia i hora (no la de «Llamadme ahora», que s'ha desat abans)
-    const demo = crides.filter((c) => c.p_dades?.demo_slot && !c.p_dades?.answers?.trucar).pop();
-    ok(`${nom} · la demo desa l'hora amb zona (${demo?.p_dades?.demo_slot})`, /T\d\d:00:00\+0[12]:00$/.test(demo?.p_dades?.demo_slot || ''));
-    await p.screenshot({ path: `${OUT}/${nom}-empezar-4-fet.png`, fullPage: true });
+    await p.unroute('**/rest/v1/rpc/web_lead_desa');
+    await p.route('**/rest/v1/rpc/web_lead_desa', (route) => route.fulfill({ status: 200, contentType: 'application/json', body: '{"ok": false}' }));
+    await p.click('text=Hostly completo');
+    await p.waitForSelector('[role=alert]', { timeout: 20000 });
+    ok(`${nom} · si no es pot desar, ho diu i no promet la trucada`, /No se ha podido guardar/.test(await p.locator('[role=alert]').innerText()) && (await p.locator('text=Te llamaremos.').count()) === 0);
+    await p.unroute('**/rest/v1/rpc/web_lead_desa');
+    await p.route('**/rest/v1/rpc/web_lead_desa', async (route) => {
+      crides.push(JSON.parse(route.request().postData() || '{}'));
+      await route.fulfill({ status: 200, contentType: 'application/json', body: '{"ok": true}' });
+    });
     // 5. Gratis
     await p.goto(`${BASE}/es/empezar`, { waitUntil: 'networkidle' });
     const recorda = await p.inputValue('#emp-tel');

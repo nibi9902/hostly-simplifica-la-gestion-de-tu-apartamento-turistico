@@ -59,24 +59,12 @@
       "nota": "Te llevamos a app.hostlylabs.com. Si te atascas, te llamamos."
     },
     "demo": {
-      "titulo": "Genial, {{nombre}}. Te ayudamos a conectarlo todo.",
-      "subtitulo": "Para que te funcione bien desde el primer día, lo dejamos listo contigo en una llamada: vemos tus pisos y conectamos Airbnb y Booking.",
-      "dia": "Elige el día",
-      "hora": "Elige la hora",
-      "zona": "Hora de España peninsular",
-      "boton": "Reservar la llamada",
-      "boton_falta": "Elige día y hora",
-      "hecho_titulo": "Apuntado, {{nombre}}: {{dia}} a las {{hora}}.",
-      "hecho_texto": "Te lo confirmamos por WhatsApp.",
-      "mientras": "Mientras tanto, si quieres, crea tu cuenta: la dejaremos lista en la llamada.",
-      "mientras_boton": "Crear mi cuenta",
-      "cambiar": "Cambiar la hora",
-      "titulo_sense_nom": "Genial. Te ayudamos a conectarlo todo.",
       "ara": "Llamadme ahora",
       "ara_nota": "Te llamamos en unos minutos al {{telefon}}.",
-      "o_dia": "Prefiero elegir un día",
       "dema": "Llamadme mañana",
-      "dema_nota": "Ahora no estamos. Te llamamos mañana por la mañana al {{telefon}}."
+      "dema_nota": "Ahora no estamos. Te llamamos mañana por la mañana al {{telefon}}.",
+      "mientras": "Mientras tanto, si quieres, crea tu cuenta: la dejaremos lista en la llamada.",
+      "mientras_boton": "Crear mi cuenta"
     },
     "costat": {
       "titulo": "Cómo funciona",
@@ -100,14 +88,22 @@
         "Soporte en castellano y catalán"
       ]
     },
+    "trucarem": {
+      "titulo": "Listo, {{nombre}}. Te llamaremos.",
+      "titulo_sense_nom": "Listo. Te llamaremos.",
+      "texto": "Será al {{telefon}}. En la llamada vemos tus pisos y conectamos Airbnb y Booking, para que te funcione bien desde el primer día.",
+      "ara_nota": "Si te va bien ahora, te llamamos en unos minutos.",
+      "dema_nota": "Ahora no estamos. Te llamamos mañana por la mañana."
+    },
     "trucant": {
       "titulo": "Te llamamos ahora, {{nombre}}.",
       "titulo_sense_nom": "Te llamamos ahora.",
-      "texto": "En unos minutos, al {{telefon}}. Si no es buen momento, elige otro.",
-      "cambiar": "Elegir otro momento",
-      "titulo_dema": "Te llamamos mañana, {{nombre}}.",
-      "titulo_dema_sense_nom": "Te llamamos mañana.",
-      "texto_dema": "Por la mañana, al {{telefon}}. Si te va mejor otro momento, elígelo."
+      "texto": "En unos minutos, al {{telefon}}."
+    },
+    "trucant_dema": {
+      "titulo": "Te llamamos mañana, {{nombre}}.",
+      "titulo_sense_nom": "Te llamamos mañana.",
+      "texto": "Por la mañana, al {{telefon}}."
     }
   },
   "calcula": {

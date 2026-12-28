@@ -49,9 +49,8 @@
      («Respostes: pisos = 3») i es recorda si hi torna. Es desa abans de continuar.
    - **Pla**: «Hostly completo» (recomanat) o «Solo el check-in y la policía». Un clic.
    - **Gratis** → `https://app.hostlylabs.com/signup?pla=gratuit` (l'alta gratuïta de l'app,
-     des del 07-10-2026). **Complet** → tria dia i hora (de dilluns a divendres, 10–13 h i
-     16–18 h, hora de Madrid, com a mínim d'aquí a 2 hores) → «Te confirmamos la hora por
-     WhatsApp».
+     des del 07-10-2026). **Complet** → «Te llamaremos»: l'equip li truca, sense
+     triar dia ni hora (el Biel, 28-12-2026), i hi ha «Llamadme ahora» per a qui la vol de seguida.
 3. **`/calcula`** (`src/pages/Calcula.tsx` + `src/lib/calcula.ts`): pisos, on, què fa servir,
    hores a la setmana, qui ho porta. El resultat es veu sense demanar res; el detall eina per
    eina es desbloqueja amb el telèfon. Només compten com a estalvi les eines que Hostly

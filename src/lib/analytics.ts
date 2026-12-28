@@ -26,7 +26,7 @@ type EventName =
   | 'empezar_datos'          // Pas 1 de /empezar desat (telèfon, nom, correu i pisos)
   | 'empezar_plan'           // Pas 2: tria gratis o complet
   | 'empezar_cuenta'         // Pas 3 gratis: va a crear el compte a l'app
-  | 'demo_solicitada'        // Pas 3 complet: ha triat dia i hora
+  | 'demo_solicitada'        // Pas 3 complet: ha premut «Llamadme ahora»
   | 'calcula_resultado'      // Ha acabat les preguntes de /calcula
   | 'calcula_telefono'       // Ha deixat el telèfon per veure el detall
   | 'llamame_enviado'        // «Te llamo» de preus
